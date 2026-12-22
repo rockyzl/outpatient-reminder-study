@@ -1,0 +1,588 @@
+{
+  "capacity": {
+    "50": {
+      "all": {
+        "history": {
+          "original": 180,
+          "without_history": 0,
+          "hits": 160,
+          "gained": 52,
+          "given_up": 72
+        },
+        "boost": {
+          "original": 178,
+          "without_history": 0,
+          "hits": 150,
+          "gained": 45,
+          "given_up": 73
+        },
+        "unknown": 8745,
+        "unknown_misses": 2242,
+        "reserved": 171,
+        "leave_one_date_out_range": [
+          -10,
+          8
+        ]
+      },
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "unknown": 1236,
+          "unknown_misses": 349,
+          "reserved": 23,
+          "history": {
+            "original": 34,
+            "without_history": 0,
+            "hits": 24,
+            "gained": 5,
+            "given_up": 15
+          },
+          "boost": {
+            "original": 30,
+            "without_history": 0,
+            "hits": 24,
+            "gained": 8,
+            "given_up": 14
+          }
+        },
+        {
+          "date": "2016-05-31",
+          "unknown": 1087,
+          "unknown_misses": 247,
+          "reserved": 22,
+          "history": {
+            "original": 24,
+            "without_history": 0,
+            "hits": 17,
+            "gained": 2,
+            "given_up": 9
+          },
+          "boost": {
+            "original": 17,
+            "without_history": 0,
+            "hits": 22,
+            "gained": 8,
+            "given_up": 3
+          }
+        },
+        {
+          "date": "2016-06-01",
+          "unknown": 1190,
+          "unknown_misses": 325,
+          "reserved": 23,
+          "history": {
+            "original": 17,
+            "without_history": 0,
+            "hits": 21,
+            "gained": 11,
+            "given_up": 7
+          },
+          "boost": {
+            "original": 23,
+            "without_history": 0,
+            "hits": 14,
+            "gained": 4,
+            "given_up": 13
+          }
+        },
+        {
+          "date": "2016-06-02",
+          "unknown": 1084,
+          "unknown_misses": 269,
+          "reserved": 22,
+          "history": {
+            "original": 20,
+            "without_history": 0,
+            "hits": 22,
+            "gained": 11,
+            "given_up": 9
+          },
+          "boost": {
+            "original": 28,
+            "without_history": 0,
+            "hits": 23,
+            "gained": 6,
+            "given_up": 11
+          }
+        },
+        {
+          "date": "2016-06-03",
+          "unknown": 977,
+          "unknown_misses": 252,
+          "reserved": 22,
+          "history": {
+            "original": 17,
+            "without_history": 0,
+            "hits": 12,
+            "gained": 5,
+            "given_up": 10
+          },
+          "boost": {
+            "original": 16,
+            "without_history": 0,
+            "hits": 13,
+            "gained": 4,
+            "given_up": 7
+          }
+        },
+        {
+          "date": "2016-06-06",
+          "unknown": 1174,
+          "unknown_misses": 311,
+          "reserved": 20,
+          "history": {
+            "original": 24,
+            "without_history": 0,
+            "hits": 25,
+            "gained": 4,
+            "given_up": 3
+          },
+          "boost": {
+            "original": 32,
+            "without_history": 0,
+            "hits": 27,
+            "gained": 7,
+            "given_up": 12
+          }
+        },
+        {
+          "date": "2016-06-07",
+          "unknown": 954,
+          "unknown_misses": 249,
+          "reserved": 19,
+          "history": {
+            "original": 24,
+            "without_history": 0,
+            "hits": 26,
+            "gained": 11,
+            "given_up": 9
+          },
+          "boost": {
+            "original": 14,
+            "without_history": 0,
+            "hits": 12,
+            "gained": 4,
+            "given_up": 6
+          }
+        },
+        {
+          "date": "2016-06-08",
+          "unknown": 1043,
+          "unknown_misses": 240,
+          "reserved": 20,
+          "history": {
+            "original": 20,
+            "without_history": 0,
+            "hits": 13,
+            "gained": 3,
+            "given_up": 10
+          },
+          "boost": {
+            "original": 18,
+            "without_history": 0,
+            "hits": 15,
+            "gained": 4,
+            "given_up": 7
+          }
+        }
+      ]
+    },
+    "100": {
+      "all": {
+        "history": {
+          "original": 329,
+          "without_history": 0,
+          "hits": 296,
+          "gained": 90,
+          "given_up": 123
+        },
+        "boost": {
+          "original": 317,
+          "without_history": 0,
+          "hits": 292,
+          "gained": 95,
+          "given_up": 120
+        },
+        "unknown": 8745,
+        "unknown_misses": 2242,
+        "reserved": 341,
+        "leave_one_date_out_range": [
+          -18,
+          -2
+        ]
+      },
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "unknown": 1236,
+          "unknown_misses": 349,
+          "reserved": 45,
+          "history": {
+            "original": 51,
+            "without_history": 0,
+            "hits": 47,
+            "gained": 11,
+            "given_up": 15
+          },
+          "boost": {
+            "original": 52,
+            "without_history": 0,
+            "hits": 46,
+            "gained": 15,
+            "given_up": 21
+          }
+        },
+        {
+          "date": "2016-05-31",
+          "unknown": 1087,
+          "unknown_misses": 247,
+          "reserved": 44,
+          "history": {
+            "original": 40,
+            "without_history": 0,
+            "hits": 34,
+            "gained": 7,
+            "given_up": 13
+          },
+          "boost": {
+            "original": 30,
+            "without_history": 0,
+            "hits": 32,
+            "gained": 12,
+            "given_up": 10
+          }
+        },
+        {
+          "date": "2016-06-01",
+          "unknown": 1190,
+          "unknown_misses": 325,
+          "reserved": 47,
+          "history": {
+            "original": 36,
+            "without_history": 0,
+            "hits": 31,
+            "gained": 13,
+            "given_up": 18
+          },
+          "boost": {
+            "original": 42,
+            "without_history": 0,
+            "hits": 39,
+            "gained": 15,
+            "given_up": 18
+          }
+        },
+        {
+          "date": "2016-06-02",
+          "unknown": 1084,
+          "unknown_misses": 269,
+          "reserved": 43,
+          "history": {
+            "original": 41,
+            "without_history": 0,
+            "hits": 40,
+            "gained": 14,
+            "given_up": 15
+          },
+          "boost": {
+            "original": 44,
+            "without_history": 0,
+            "hits": 42,
+            "gained": 13,
+            "given_up": 15
+          }
+        },
+        {
+          "date": "2016-06-03",
+          "unknown": 977,
+          "unknown_misses": 252,
+          "reserved": 43,
+          "history": {
+            "original": 35,
+            "without_history": 0,
+            "hits": 32,
+            "gained": 13,
+            "given_up": 16
+          },
+          "boost": {
+            "original": 33,
+            "without_history": 0,
+            "hits": 29,
+            "gained": 10,
+            "given_up": 14
+          }
+        },
+        {
+          "date": "2016-06-06",
+          "unknown": 1174,
+          "unknown_misses": 311,
+          "reserved": 40,
+          "history": {
+            "original": 45,
+            "without_history": 0,
+            "hits": 38,
+            "gained": 9,
+            "given_up": 16
+          },
+          "boost": {
+            "original": 51,
+            "without_history": 0,
+            "hits": 49,
+            "gained": 14,
+            "given_up": 16
+          }
+        },
+        {
+          "date": "2016-06-07",
+          "unknown": 954,
+          "unknown_misses": 249,
+          "reserved": 39,
+          "history": {
+            "original": 41,
+            "without_history": 0,
+            "hits": 43,
+            "gained": 16,
+            "given_up": 14
+          },
+          "boost": {
+            "original": 34,
+            "without_history": 0,
+            "hits": 27,
+            "gained": 9,
+            "given_up": 16
+          }
+        },
+        {
+          "date": "2016-06-08",
+          "unknown": 1043,
+          "unknown_misses": 240,
+          "reserved": 40,
+          "history": {
+            "original": 40,
+            "without_history": 0,
+            "hits": 31,
+            "gained": 7,
+            "given_up": 16
+          },
+          "boost": {
+            "original": 31,
+            "without_history": 0,
+            "hits": 28,
+            "gained": 7,
+            "given_up": 10
+          }
+        }
+      ]
+    },
+    "200": {
+      "all": {
+        "history": {
+          "original": 577,
+          "without_history": 0,
+          "hits": 547,
+          "gained": 179,
+          "given_up": 209
+        },
+        "boost": {
+          "original": 605,
+          "without_history": 0,
+          "hits": 550,
+          "gained": 191,
+          "given_up": 246
+        },
+        "unknown": 8745,
+        "unknown_misses": 2242,
+        "reserved": 685,
+        "leave_one_date_out_range": [
+          19,
+          36
+        ]
+      },
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "unknown": 1236,
+          "unknown_misses": 349,
+          "reserved": 91,
+          "history": {
+            "original": 79,
+            "without_history": 0,
+            "hits": 77,
+            "gained": 23,
+            "given_up": 25
+          },
+          "boost": {
+            "original": 85,
+            "without_history": 0,
+            "hits": 83,
+            "gained": 29,
+            "given_up": 31
+          }
+        },
+        {
+          "date": "2016-05-31",
+          "unknown": 1087,
+          "unknown_misses": 247,
+          "reserved": 88,
+          "history": {
+            "original": 70,
+            "without_history": 0,
+            "hits": 61,
+            "gained": 18,
+            "given_up": 27
+          },
+          "boost": {
+            "original": 72,
+            "without_history": 0,
+            "hits": 56,
+            "gained": 22,
+            "given_up": 38
+          }
+        },
+        {
+          "date": "2016-06-01",
+          "unknown": 1190,
+          "unknown_misses": 325,
+          "reserved": 94,
+          "history": {
+            "original": 66,
+            "without_history": 0,
+            "hits": 63,
+            "gained": 23,
+            "given_up": 26
+          },
+          "boost": {
+            "original": 75,
+            "without_history": 0,
+            "hits": 68,
+            "gained": 26,
+            "given_up": 33
+          }
+        },
+        {
+          "date": "2016-06-02",
+          "unknown": 1084,
+          "unknown_misses": 269,
+          "reserved": 87,
+          "history": {
+            "original": 77,
+            "without_history": 0,
+            "hits": 70,
+            "gained": 25,
+            "given_up": 32
+          },
+          "boost": {
+            "original": 83,
+            "without_history": 0,
+            "hits": 76,
+            "gained": 27,
+            "given_up": 34
+          }
+        },
+        {
+          "date": "2016-06-03",
+          "unknown": 977,
+          "unknown_misses": 252,
+          "reserved": 87,
+          "history": {
+            "original": 75,
+            "without_history": 0,
+            "hits": 69,
+            "gained": 25,
+            "given_up": 31
+          },
+          "boost": {
+            "original": 76,
+            "without_history": 0,
+            "hits": 62,
+            "gained": 23,
+            "given_up": 37
+          }
+        },
+        {
+          "date": "2016-06-06",
+          "unknown": 1174,
+          "unknown_misses": 311,
+          "reserved": 81,
+          "history": {
+            "original": 73,
+            "without_history": 0,
+            "hits": 72,
+            "gained": 23,
+            "given_up": 24
+          },
+          "boost": {
+            "original": 81,
+            "without_history": 0,
+            "hits": 88,
+            "gained": 28,
+            "given_up": 21
+          }
+        },
+        {
+          "date": "2016-06-07",
+          "unknown": 954,
+          "unknown_misses": 249,
+          "reserved": 77,
+          "history": {
+            "original": 74,
+            "without_history": 0,
+            "hits": 78,
+            "gained": 29,
+            "given_up": 25
+          },
+          "boost": {
+            "original": 66,
+            "without_history": 0,
+            "hits": 66,
+            "gained": 24,
+            "given_up": 24
+          }
+        },
+        {
+          "date": "2016-06-08",
+          "unknown": 1043,
+          "unknown_misses": 240,
+          "reserved": 80,
+          "history": {
+            "original": 63,
+            "without_history": 0,
+            "hits": 57,
+            "gained": 13,
+            "given_up": 19
+          },
+          "boost": {
+            "original": 67,
+            "without_history": 0,
+            "hits": 51,
+            "gained": 12,
+            "given_up": 28
+          }
+        }
+      ]
+    }
+  },
+  "fictional_examples": [
+    {
+      "longest": 40,
+      "seen": 3,
+      "missed": 0,
+      "rate": 0.142857,
+      "boost": 0.338317
+    },
+    {
+      "longest": 7,
+      "seen": 3,
+      "missed": 2,
+      "rate": 0.428571,
+      "boost": 0.430494
+    },
+    {
+      "longest": 20,
+      "seen": 0,
+      "missed": 0,
+      "rate": 0.25,
+      "boost": 0.309701
+    }
+  ]
+}

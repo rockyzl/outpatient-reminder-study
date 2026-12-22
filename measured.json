@@ -1,0 +1,684 @@
+{
+  "source": "9132d3e7d0246617df9041d3764f20ad6f08e7b0d9f0997fa254fc5e52eda27d",
+  "funnel": {
+    "rows": 110527,
+    "bad_dates": 5,
+    "late": 43776,
+    "eligible_rows": 66746,
+    "patient_days": 63444
+  },
+  "split": {
+    "train": {
+      "n": 31248,
+      "days": 14,
+      "start": "2016-04-29",
+      "end": "2016-05-17"
+    },
+    "val": {
+      "n": 6700,
+      "days": 3,
+      "start": "2016-05-20",
+      "end": "2016-05-25"
+    },
+    "refit": {
+      "n": 42935,
+      "days": 19,
+      "start": "2016-04-29",
+      "end": "2016-05-25"
+    },
+    "test": {
+      "n": 20509,
+      "days": 8,
+      "start": "2016-05-30",
+      "end": "2016-06-08"
+    }
+  },
+  "validation": {
+    "logistic": {
+      "hits": 129,
+      "auc": 0.553542,
+      "ap": 0.347734,
+      "brier": 0.20834
+    },
+    "boost": {
+      "hits": 143,
+      "auc": 0.575657,
+      "ap": 0.366384,
+      "brier": 0.207014
+    }
+  },
+  "model": "boost",
+  "metrics": {
+    "auc": 0.560944,
+    "ap": 0.317084,
+    "brier": 0.195347
+  },
+  "capacity": {
+    "50": {
+      "n": 20509,
+      "misses": 5397,
+      "slots": 400,
+      "multi_visit": 993,
+      "expected_random": 105.23,
+      "counts": {
+        "lead": 117,
+        "history": 180,
+        "boost": 178
+      },
+      "precision": 0.445,
+      "recall": 0.03298,
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "eligible": 2729,
+          "misses": 791,
+          "slots": 50,
+          "random": 14.49248809087578,
+          "repeat": 141,
+          "lead": 13,
+          "history": 34,
+          "boost": 30
+        },
+        {
+          "date": "2016-05-31",
+          "eligible": 2477,
+          "misses": 599,
+          "slots": 50,
+          "random": 12.091239402503028,
+          "repeat": 133,
+          "lead": 7,
+          "history": 24,
+          "boost": 17
+        },
+        {
+          "date": "2016-06-01",
+          "eligible": 2545,
+          "misses": 654,
+          "slots": 50,
+          "random": 12.848722986247543,
+          "repeat": 114,
+          "lead": 14,
+          "history": 17,
+          "boost": 23
+        },
+        {
+          "date": "2016-06-02",
+          "eligible": 2502,
+          "misses": 666,
+          "slots": 50,
+          "random": 13.309352517985612,
+          "repeat": 105,
+          "lead": 20,
+          "history": 20,
+          "boost": 28
+        },
+        {
+          "date": "2016-06-03",
+          "eligible": 2255,
+          "misses": 630,
+          "slots": 50,
+          "random": 13.968957871396896,
+          "repeat": 123,
+          "lead": 13,
+          "history": 17,
+          "boost": 16
+        },
+        {
+          "date": "2016-06-06",
+          "eligible": 2915,
+          "misses": 777,
+          "slots": 50,
+          "random": 13.32761578044597,
+          "repeat": 147,
+          "lead": 15,
+          "history": 24,
+          "boost": 32
+        },
+        {
+          "date": "2016-06-07",
+          "eligible": 2477,
+          "misses": 652,
+          "slots": 50,
+          "random": 13.161081953976584,
+          "repeat": 133,
+          "lead": 24,
+          "history": 24,
+          "boost": 14
+        },
+        {
+          "date": "2016-06-08",
+          "eligible": 2609,
+          "misses": 628,
+          "slots": 50,
+          "random": 12.035262552702184,
+          "repeat": 97,
+          "lead": 11,
+          "history": 20,
+          "boost": 18
+        }
+      ]
+    },
+    "100": {
+      "n": 20509,
+      "misses": 5397,
+      "slots": 800,
+      "multi_visit": 993,
+      "expected_random": 210.47,
+      "counts": {
+        "lead": 219,
+        "history": 329,
+        "boost": 317
+      },
+      "precision": 0.39625,
+      "recall": 0.05874,
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "eligible": 2729,
+          "misses": 791,
+          "slots": 100,
+          "random": 28.98497618175156,
+          "repeat": 141,
+          "lead": 26,
+          "history": 51,
+          "boost": 52
+        },
+        {
+          "date": "2016-05-31",
+          "eligible": 2477,
+          "misses": 599,
+          "slots": 100,
+          "random": 24.182478805006056,
+          "repeat": 133,
+          "lead": 19,
+          "history": 40,
+          "boost": 30
+        },
+        {
+          "date": "2016-06-01",
+          "eligible": 2545,
+          "misses": 654,
+          "slots": 100,
+          "random": 25.697445972495085,
+          "repeat": 114,
+          "lead": 20,
+          "history": 36,
+          "boost": 42
+        },
+        {
+          "date": "2016-06-02",
+          "eligible": 2502,
+          "misses": 666,
+          "slots": 100,
+          "random": 26.618705035971225,
+          "repeat": 105,
+          "lead": 34,
+          "history": 41,
+          "boost": 44
+        },
+        {
+          "date": "2016-06-03",
+          "eligible": 2255,
+          "misses": 630,
+          "slots": 100,
+          "random": 27.93791574279379,
+          "repeat": 123,
+          "lead": 26,
+          "history": 35,
+          "boost": 33
+        },
+        {
+          "date": "2016-06-06",
+          "eligible": 2915,
+          "misses": 777,
+          "slots": 100,
+          "random": 26.65523156089194,
+          "repeat": 147,
+          "lead": 29,
+          "history": 45,
+          "boost": 51
+        },
+        {
+          "date": "2016-06-07",
+          "eligible": 2477,
+          "misses": 652,
+          "slots": 100,
+          "random": 26.32216390795317,
+          "repeat": 133,
+          "lead": 38,
+          "history": 41,
+          "boost": 34
+        },
+        {
+          "date": "2016-06-08",
+          "eligible": 2609,
+          "misses": 628,
+          "slots": 100,
+          "random": 24.070525105404368,
+          "repeat": 97,
+          "lead": 27,
+          "history": 40,
+          "boost": 31
+        }
+      ]
+    },
+    "200": {
+      "n": 20509,
+      "misses": 5397,
+      "slots": 1600,
+      "multi_visit": 993,
+      "expected_random": 420.94,
+      "counts": {
+        "lead": 449,
+        "history": 577,
+        "boost": 605
+      },
+      "precision": 0.37812,
+      "recall": 0.1121,
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "eligible": 2729,
+          "misses": 791,
+          "slots": 200,
+          "random": 57.96995236350312,
+          "repeat": 141,
+          "lead": 48,
+          "history": 79,
+          "boost": 85
+        },
+        {
+          "date": "2016-05-31",
+          "eligible": 2477,
+          "misses": 599,
+          "slots": 200,
+          "random": 48.36495761001211,
+          "repeat": 133,
+          "lead": 44,
+          "history": 70,
+          "boost": 72
+        },
+        {
+          "date": "2016-06-01",
+          "eligible": 2545,
+          "misses": 654,
+          "slots": 200,
+          "random": 51.39489194499017,
+          "repeat": 114,
+          "lead": 51,
+          "history": 66,
+          "boost": 75
+        },
+        {
+          "date": "2016-06-02",
+          "eligible": 2502,
+          "misses": 666,
+          "slots": 200,
+          "random": 53.23741007194245,
+          "repeat": 105,
+          "lead": 61,
+          "history": 77,
+          "boost": 83
+        },
+        {
+          "date": "2016-06-03",
+          "eligible": 2255,
+          "misses": 630,
+          "slots": 200,
+          "random": 55.87583148558758,
+          "repeat": 123,
+          "lead": 59,
+          "history": 75,
+          "boost": 76
+        },
+        {
+          "date": "2016-06-06",
+          "eligible": 2915,
+          "misses": 777,
+          "slots": 200,
+          "random": 53.31046312178388,
+          "repeat": 147,
+          "lead": 70,
+          "history": 73,
+          "boost": 81
+        },
+        {
+          "date": "2016-06-07",
+          "eligible": 2477,
+          "misses": 652,
+          "slots": 200,
+          "random": 52.64432781590634,
+          "repeat": 133,
+          "lead": 65,
+          "history": 74,
+          "boost": 66
+        },
+        {
+          "date": "2016-06-08",
+          "eligible": 2609,
+          "misses": 628,
+          "slots": 200,
+          "random": 48.141050210808736,
+          "repeat": 97,
+          "lead": 51,
+          "history": 63,
+          "boost": 67
+        }
+      ]
+    }
+  },
+  "slices": {
+    "no_prior": {
+      "n": 8745,
+      "misses": 2242,
+      "slots": 800,
+      "multi_visit": 229,
+      "expected_random": 204.48,
+      "counts": {
+        "lead": 210,
+        "history": 210,
+        "boost": 227
+      },
+      "precision": 0.28375,
+      "recall": 0.10125,
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "eligible": 1236,
+          "misses": 349,
+          "slots": 100,
+          "random": 28.236245954692556,
+          "repeat": 38,
+          "lead": 26,
+          "history": 26,
+          "boost": 31
+        },
+        {
+          "date": "2016-05-31",
+          "eligible": 1087,
+          "misses": 247,
+          "slots": 100,
+          "random": 22.723091076356948,
+          "repeat": 36,
+          "lead": 20,
+          "history": 20,
+          "boost": 28
+        },
+        {
+          "date": "2016-06-01",
+          "eligible": 1190,
+          "misses": 325,
+          "slots": 100,
+          "random": 27.310924369747898,
+          "repeat": 34,
+          "lead": 25,
+          "history": 25,
+          "boost": 28
+        },
+        {
+          "date": "2016-06-02",
+          "eligible": 1084,
+          "misses": 269,
+          "slots": 100,
+          "random": 24.81549815498155,
+          "repeat": 17,
+          "lead": 27,
+          "history": 27,
+          "boost": 29
+        },
+        {
+          "date": "2016-06-03",
+          "eligible": 977,
+          "misses": 252,
+          "slots": 100,
+          "random": 25.79324462640737,
+          "repeat": 28,
+          "lead": 27,
+          "history": 27,
+          "boost": 28
+        },
+        {
+          "date": "2016-06-06",
+          "eligible": 1174,
+          "misses": 311,
+          "slots": 100,
+          "random": 26.490630323679724,
+          "repeat": 31,
+          "lead": 32,
+          "history": 32,
+          "boost": 36
+        },
+        {
+          "date": "2016-06-07",
+          "eligible": 954,
+          "misses": 249,
+          "slots": 100,
+          "random": 26.10062893081761,
+          "repeat": 29,
+          "lead": 35,
+          "history": 35,
+          "boost": 29
+        },
+        {
+          "date": "2016-06-08",
+          "eligible": 1043,
+          "misses": 240,
+          "slots": 100,
+          "random": 23.010546500479386,
+          "repeat": 16,
+          "lead": 18,
+          "history": 18,
+          "boost": 18
+        }
+      ]
+    },
+    "known": {
+      "n": 11764,
+      "misses": 3155,
+      "slots": 800,
+      "multi_visit": 764,
+      "expected_random": 214.79,
+      "counts": {
+        "lead": 252,
+        "history": 329,
+        "boost": 317
+      },
+      "precision": 0.39625,
+      "recall": 0.10048,
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "eligible": 1493,
+          "misses": 442,
+          "slots": 100,
+          "random": 29.604822505023442,
+          "repeat": 103,
+          "lead": 25,
+          "history": 51,
+          "boost": 52
+        },
+        {
+          "date": "2016-05-31",
+          "eligible": 1390,
+          "misses": 352,
+          "slots": 100,
+          "random": 25.323741007194243,
+          "repeat": 97,
+          "lead": 26,
+          "history": 40,
+          "boost": 30
+        },
+        {
+          "date": "2016-06-01",
+          "eligible": 1355,
+          "misses": 329,
+          "slots": 100,
+          "random": 24.28044280442804,
+          "repeat": 80,
+          "lead": 30,
+          "history": 36,
+          "boost": 42
+        },
+        {
+          "date": "2016-06-02",
+          "eligible": 1418,
+          "misses": 397,
+          "slots": 100,
+          "random": 27.997179125528916,
+          "repeat": 88,
+          "lead": 39,
+          "history": 41,
+          "boost": 44
+        },
+        {
+          "date": "2016-06-03",
+          "eligible": 1278,
+          "misses": 378,
+          "slots": 100,
+          "random": 29.577464788732392,
+          "repeat": 95,
+          "lead": 32,
+          "history": 35,
+          "boost": 33
+        },
+        {
+          "date": "2016-06-06",
+          "eligible": 1741,
+          "misses": 466,
+          "slots": 100,
+          "random": 26.766226306720277,
+          "repeat": 116,
+          "lead": 39,
+          "history": 45,
+          "boost": 51
+        },
+        {
+          "date": "2016-06-07",
+          "eligible": 1523,
+          "misses": 403,
+          "slots": 100,
+          "random": 26.460932370321732,
+          "repeat": 104,
+          "lead": 29,
+          "history": 41,
+          "boost": 34
+        },
+        {
+          "date": "2016-06-08",
+          "eligible": 1566,
+          "misses": 388,
+          "slots": 100,
+          "random": 24.776500638569605,
+          "repeat": 81,
+          "lead": 32,
+          "history": 40,
+          "boost": 31
+        }
+      ]
+    },
+    "multi_dates": {
+      "n": 20509,
+      "misses": 5397,
+      "slots": 800,
+      "multi_visit": 993,
+      "expected_random": 210.47,
+      "counts": {
+        "lead": 219,
+        "history": 329,
+        "boost": 317
+      },
+      "precision": 0.39625,
+      "recall": 0.05874,
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "eligible": 2729,
+          "misses": 791,
+          "slots": 100,
+          "random": 28.98497618175156,
+          "repeat": 141,
+          "lead": 26,
+          "history": 51,
+          "boost": 52
+        },
+        {
+          "date": "2016-05-31",
+          "eligible": 2477,
+          "misses": 599,
+          "slots": 100,
+          "random": 24.182478805006056,
+          "repeat": 133,
+          "lead": 19,
+          "history": 40,
+          "boost": 30
+        },
+        {
+          "date": "2016-06-01",
+          "eligible": 2545,
+          "misses": 654,
+          "slots": 100,
+          "random": 25.697445972495085,
+          "repeat": 114,
+          "lead": 20,
+          "history": 36,
+          "boost": 42
+        },
+        {
+          "date": "2016-06-02",
+          "eligible": 2502,
+          "misses": 666,
+          "slots": 100,
+          "random": 26.618705035971225,
+          "repeat": 105,
+          "lead": 34,
+          "history": 41,
+          "boost": 44
+        },
+        {
+          "date": "2016-06-03",
+          "eligible": 2255,
+          "misses": 630,
+          "slots": 100,
+          "random": 27.93791574279379,
+          "repeat": 123,
+          "lead": 26,
+          "history": 35,
+          "boost": 33
+        },
+        {
+          "date": "2016-06-06",
+          "eligible": 2915,
+          "misses": 777,
+          "slots": 100,
+          "random": 26.65523156089194,
+          "repeat": 147,
+          "lead": 29,
+          "history": 45,
+          "boost": 51
+        },
+        {
+          "date": "2016-06-07",
+          "eligible": 2477,
+          "misses": 652,
+          "slots": 100,
+          "random": 26.32216390795317,
+          "repeat": 133,
+          "lead": 38,
+          "history": 41,
+          "boost": 34
+        },
+        {
+          "date": "2016-06-08",
+          "eligible": 2609,
+          "misses": 628,
+          "slots": 100,
+          "random": 24.070525105404368,
+          "repeat": 97,
+          "lead": 27,
+          "history": 40,
+          "boost": 31
+        }
+      ]
+    }
+  }
+}

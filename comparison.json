@@ -1,0 +1,1597 @@
+{
+  "checks": {
+    "changed_labels_no_feature_change": true,
+    "reversed_training_order_same": true
+  },
+  "validation": {
+    "slots": 300,
+    "total": 6700,
+    "absent": 2013,
+    "unknown": 3342,
+    "miss_unknown": 983,
+    "reserve": 150,
+    "random_mean": 44.06854856051737,
+    "random_variance": 29.616877793679723,
+    "free": {
+      "lead": {
+        "hits": 85,
+        "unknown": 206,
+        "unknown_hits": 55
+      },
+      "history": {
+        "hits": 128,
+        "unknown": 0,
+        "unknown_hits": 0
+      },
+      "boost": {
+        "hits": 143,
+        "unknown": 0,
+        "unknown_hits": 0
+      },
+      "recent": {
+        "hits": 133,
+        "unknown": 0,
+        "unknown_hits": 0
+      }
+    },
+    "quota": {
+      "lead": {
+        "hits": 93,
+        "unknown": 150,
+        "unknown_hits": 38
+      },
+      "history": {
+        "hits": 109,
+        "unknown": 150,
+        "unknown_hits": 38
+      },
+      "boost": {
+        "hits": 132,
+        "unknown": 150,
+        "unknown_hits": 54
+      },
+      "recent": {
+        "hits": 128,
+        "unknown": 150,
+        "unknown_hits": 55
+      }
+    }
+  },
+  "quality": {
+    "boost": {
+      "auc": 0.560944,
+      "ap": 0.317084,
+      "brier": 0.195347
+    },
+    "recent": {
+      "auc": 0.560527,
+      "ap": 0.315787,
+      "brier": 0.194747
+    }
+  },
+  "capacity": {
+    "50": {
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "slots": 50,
+          "total": 2729,
+          "absent": 791,
+          "unknown": 1236,
+          "miss_unknown": 349,
+          "reserve": 23,
+          "random_mean": 6.494336569579288,
+          "random_variance": 4.577557249874882,
+          "free": {
+            "lead": {
+              "hits": 13,
+              "unknown": 30,
+              "unknown_hits": 7
+            },
+            "history": {
+              "hits": 34,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 30,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 29,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 12,
+              "unknown": 23,
+              "unknown_hits": 5
+            },
+            "history": {
+              "hits": 24,
+              "unknown": 23,
+              "unknown_hits": 5
+            },
+            "boost": {
+              "hits": 24,
+              "unknown": 23,
+              "unknown_hits": 8
+            },
+            "recent": {
+              "hits": 22,
+              "unknown": 23,
+              "unknown_hits": 7
+            }
+          }
+        },
+        {
+          "date": "2016-05-31",
+          "slots": 50,
+          "total": 2477,
+          "absent": 599,
+          "unknown": 1087,
+          "miss_unknown": 247,
+          "reserve": 22,
+          "random_mean": 4.999080036798528,
+          "random_variance": 3.7884330306772678,
+          "free": {
+            "lead": {
+              "hits": 7,
+              "unknown": 33,
+              "unknown_hits": 4
+            },
+            "history": {
+              "hits": 24,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 17,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 17,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 8,
+              "unknown": 22,
+              "unknown_hits": 2
+            },
+            "history": {
+              "hits": 17,
+              "unknown": 22,
+              "unknown_hits": 2
+            },
+            "boost": {
+              "hits": 22,
+              "unknown": 22,
+              "unknown_hits": 8
+            },
+            "recent": {
+              "hits": 17,
+              "unknown": 22,
+              "unknown_hits": 8
+            }
+          }
+        },
+        {
+          "date": "2016-06-01",
+          "slots": 50,
+          "total": 2545,
+          "absent": 654,
+          "unknown": 1190,
+          "miss_unknown": 325,
+          "reserve": 23,
+          "random_mean": 6.281512605042016,
+          "random_variance": 4.481489498782742,
+          "free": {
+            "lead": {
+              "hits": 14,
+              "unknown": 33,
+              "unknown_hits": 11
+            },
+            "history": {
+              "hits": 17,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 23,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 22,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 16,
+              "unknown": 23,
+              "unknown_hits": 11
+            },
+            "history": {
+              "hits": 21,
+              "unknown": 23,
+              "unknown_hits": 11
+            },
+            "boost": {
+              "hits": 14,
+              "unknown": 23,
+              "unknown_hits": 4
+            },
+            "recent": {
+              "hits": 17,
+              "unknown": 23,
+              "unknown_hits": 4
+            }
+          }
+        },
+        {
+          "date": "2016-06-02",
+          "slots": 50,
+          "total": 2502,
+          "absent": 666,
+          "unknown": 1084,
+          "miss_unknown": 269,
+          "reserve": 22,
+          "random_mean": 5.459409594095941,
+          "random_variance": 4.025038745368595,
+          "free": {
+            "lead": {
+              "hits": 20,
+              "unknown": 34,
+              "unknown_hits": 14
+            },
+            "history": {
+              "hits": 20,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 28,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 27,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 22,
+              "unknown": 22,
+              "unknown_hits": 11
+            },
+            "history": {
+              "hits": 22,
+              "unknown": 22,
+              "unknown_hits": 11
+            },
+            "boost": {
+              "hits": 23,
+              "unknown": 22,
+              "unknown_hits": 6
+            },
+            "recent": {
+              "hits": 22,
+              "unknown": 22,
+              "unknown_hits": 6
+            }
+          }
+        },
+        {
+          "date": "2016-06-03",
+          "slots": 50,
+          "total": 2255,
+          "absent": 630,
+          "unknown": 977,
+          "miss_unknown": 252,
+          "reserve": 22,
+          "random_mean": 5.674513817809621,
+          "random_variance": 4.120269796094955,
+          "free": {
+            "lead": {
+              "hits": 13,
+              "unknown": 28,
+              "unknown_hits": 9
+            },
+            "history": {
+              "hits": 17,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 16,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 16,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 10,
+              "unknown": 22,
+              "unknown_hits": 5
+            },
+            "history": {
+              "hits": 12,
+              "unknown": 22,
+              "unknown_hits": 5
+            },
+            "boost": {
+              "hits": 13,
+              "unknown": 22,
+              "unknown_hits": 4
+            },
+            "recent": {
+              "hits": 13,
+              "unknown": 22,
+              "unknown_hits": 4
+            }
+          }
+        },
+        {
+          "date": "2016-06-06",
+          "slots": 50,
+          "total": 2915,
+          "absent": 777,
+          "unknown": 1174,
+          "miss_unknown": 311,
+          "reserve": 20,
+          "random_mean": 5.298126064735945,
+          "random_variance": 3.831534878405998,
+          "free": {
+            "lead": {
+              "hits": 15,
+              "unknown": 29,
+              "unknown_hits": 6
+            },
+            "history": {
+              "hits": 24,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 32,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 32,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 14,
+              "unknown": 20,
+              "unknown_hits": 4
+            },
+            "history": {
+              "hits": 25,
+              "unknown": 20,
+              "unknown_hits": 4
+            },
+            "boost": {
+              "hits": 27,
+              "unknown": 20,
+              "unknown_hits": 7
+            },
+            "recent": {
+              "hits": 33,
+              "unknown": 20,
+              "unknown_hits": 9
+            }
+          }
+        },
+        {
+          "date": "2016-06-07",
+          "slots": 50,
+          "total": 2477,
+          "absent": 652,
+          "unknown": 954,
+          "miss_unknown": 249,
+          "reserve": 19,
+          "random_mean": 4.959119496855346,
+          "random_variance": 3.5955391826095044,
+          "free": {
+            "lead": {
+              "hits": 24,
+              "unknown": 36,
+              "unknown_hits": 15
+            },
+            "history": {
+              "hits": 24,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 14,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 15,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 25,
+              "unknown": 19,
+              "unknown_hits": 11
+            },
+            "history": {
+              "hits": 26,
+              "unknown": 19,
+              "unknown_hits": 11
+            },
+            "boost": {
+              "hits": 12,
+              "unknown": 19,
+              "unknown_hits": 4
+            },
+            "recent": {
+              "hits": 12,
+              "unknown": 19,
+              "unknown_hits": 4
+            }
+          }
+        },
+        {
+          "date": "2016-06-08",
+          "slots": 50,
+          "total": 2609,
+          "absent": 628,
+          "unknown": 1043,
+          "miss_unknown": 240,
+          "reserve": 20,
+          "random_mean": 4.6021093000958775,
+          "random_variance": 3.4785326218666994,
+          "free": {
+            "lead": {
+              "hits": 11,
+              "unknown": 33,
+              "unknown_hits": 6
+            },
+            "history": {
+              "hits": 20,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 18,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 22,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 12,
+              "unknown": 20,
+              "unknown_hits": 3
+            },
+            "history": {
+              "hits": 13,
+              "unknown": 20,
+              "unknown_hits": 3
+            },
+            "boost": {
+              "hits": 15,
+              "unknown": 20,
+              "unknown_hits": 4
+            },
+            "recent": {
+              "hits": 18,
+              "unknown": 20,
+              "unknown_hits": 4
+            }
+          }
+        }
+      ],
+      "total": {
+        "slots": 400,
+        "total": 20509,
+        "absent": 5397,
+        "unknown": 8745,
+        "miss_unknown": 2242,
+        "reserve": 171,
+        "random_mean": 43.76820748501256,
+        "random_variance": 31.898395003680644,
+        "free": {
+          "lead": {
+            "hits": 117,
+            "unknown": 256,
+            "unknown_hits": 72
+          },
+          "history": {
+            "hits": 180,
+            "unknown": 0,
+            "unknown_hits": 0
+          },
+          "boost": {
+            "hits": 178,
+            "unknown": 0,
+            "unknown_hits": 0
+          },
+          "recent": {
+            "hits": 180,
+            "unknown": 0,
+            "unknown_hits": 0
+          }
+        },
+        "quota": {
+          "lead": {
+            "hits": 119,
+            "unknown": 171,
+            "unknown_hits": 52
+          },
+          "history": {
+            "hits": 160,
+            "unknown": 171,
+            "unknown_hits": 52
+          },
+          "boost": {
+            "hits": 150,
+            "unknown": 171,
+            "unknown_hits": 45
+          },
+          "recent": {
+            "hits": 154,
+            "unknown": 171,
+            "unknown_hits": 46
+          }
+        }
+      }
+    },
+    "100": {
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "slots": 100,
+          "total": 2729,
+          "absent": 791,
+          "unknown": 1236,
+          "miss_unknown": 349,
+          "reserve": 45,
+          "random_mean": 12.70631067961165,
+          "random_variance": 8.793654998639532,
+          "free": {
+            "lead": {
+              "hits": 26,
+              "unknown": 61,
+              "unknown_hits": 15
+            },
+            "history": {
+              "hits": 51,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 52,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 48,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 24,
+              "unknown": 45,
+              "unknown_hits": 11
+            },
+            "history": {
+              "hits": 47,
+              "unknown": 45,
+              "unknown_hits": 11
+            },
+            "boost": {
+              "hits": 46,
+              "unknown": 45,
+              "unknown_hits": 15
+            },
+            "recent": {
+              "hits": 49,
+              "unknown": 45,
+              "unknown_hits": 15
+            }
+          }
+        },
+        {
+          "date": "2016-05-31",
+          "slots": 100,
+          "total": 2477,
+          "absent": 599,
+          "unknown": 1087,
+          "miss_unknown": 247,
+          "reserve": 44,
+          "random_mean": 9.998160073597056,
+          "random_variance": 7.420348640368809,
+          "free": {
+            "lead": {
+              "hits": 19,
+              "unknown": 70,
+              "unknown_hits": 13
+            },
+            "history": {
+              "hits": 40,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 30,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 38,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 22,
+              "unknown": 44,
+              "unknown_hits": 7
+            },
+            "history": {
+              "hits": 34,
+              "unknown": 44,
+              "unknown_hits": 7
+            },
+            "boost": {
+              "hits": 32,
+              "unknown": 44,
+              "unknown_hits": 12
+            },
+            "recent": {
+              "hits": 33,
+              "unknown": 44,
+              "unknown_hits": 12
+            }
+          }
+        },
+        {
+          "date": "2016-06-01",
+          "slots": 100,
+          "total": 2545,
+          "absent": 654,
+          "unknown": 1190,
+          "miss_unknown": 325,
+          "reserve": 47,
+          "random_mean": 12.836134453781511,
+          "random_variance": 8.96949060631525,
+          "free": {
+            "lead": {
+              "hits": 20,
+              "unknown": 73,
+              "unknown_hits": 15
+            },
+            "history": {
+              "hits": 36,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 42,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 36,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 26,
+              "unknown": 47,
+              "unknown_hits": 13
+            },
+            "history": {
+              "hits": 31,
+              "unknown": 47,
+              "unknown_hits": 13
+            },
+            "boost": {
+              "hits": 39,
+              "unknown": 47,
+              "unknown_hits": 15
+            },
+            "recent": {
+              "hits": 36,
+              "unknown": 47,
+              "unknown_hits": 13
+            }
+          }
+        },
+        {
+          "date": "2016-06-02",
+          "slots": 100,
+          "total": 2502,
+          "absent": 666,
+          "unknown": 1084,
+          "miss_unknown": 269,
+          "reserve": 43,
+          "random_mean": 10.670664206642066,
+          "random_variance": 7.711556640940523,
+          "free": {
+            "lead": {
+              "hits": 34,
+              "unknown": 68,
+              "unknown_hits": 21
+            },
+            "history": {
+              "hits": 41,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 44,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 47,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 35,
+              "unknown": 43,
+              "unknown_hits": 14
+            },
+            "history": {
+              "hits": 40,
+              "unknown": 43,
+              "unknown_hits": 14
+            },
+            "boost": {
+              "hits": 42,
+              "unknown": 43,
+              "unknown_hits": 13
+            },
+            "recent": {
+              "hits": 41,
+              "unknown": 43,
+              "unknown_hits": 12
+            }
+          }
+        },
+        {
+          "date": "2016-06-03",
+          "slots": 100,
+          "total": 2255,
+          "absent": 630,
+          "unknown": 977,
+          "miss_unknown": 252,
+          "reserve": 43,
+          "random_mean": 11.091095189355169,
+          "random_variance": 7.8761673274995525,
+          "free": {
+            "lead": {
+              "hits": 26,
+              "unknown": 60,
+              "unknown_hits": 17
+            },
+            "history": {
+              "hits": 35,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 33,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 35,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 30,
+              "unknown": 43,
+              "unknown_hits": 13
+            },
+            "history": {
+              "hits": 32,
+              "unknown": 43,
+              "unknown_hits": 13
+            },
+            "boost": {
+              "hits": 29,
+              "unknown": 43,
+              "unknown_hits": 10
+            },
+            "recent": {
+              "hits": 28,
+              "unknown": 43,
+              "unknown_hits": 10
+            }
+          }
+        },
+        {
+          "date": "2016-06-06",
+          "slots": 100,
+          "total": 2915,
+          "absent": 777,
+          "unknown": 1174,
+          "miss_unknown": 311,
+          "reserve": 40,
+          "random_mean": 10.59625212947189,
+          "random_variance": 7.530260922205204,
+          "free": {
+            "lead": {
+              "hits": 29,
+              "unknown": 57,
+              "unknown_hits": 14
+            },
+            "history": {
+              "hits": 45,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 51,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 50,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 28,
+              "unknown": 40,
+              "unknown_hits": 9
+            },
+            "history": {
+              "hits": 38,
+              "unknown": 40,
+              "unknown_hits": 9
+            },
+            "boost": {
+              "hits": 49,
+              "unknown": 40,
+              "unknown_hits": 14
+            },
+            "recent": {
+              "hits": 54,
+              "unknown": 40,
+              "unknown_hits": 16
+            }
+          }
+        },
+        {
+          "date": "2016-06-07",
+          "slots": 100,
+          "total": 2477,
+          "absent": 652,
+          "unknown": 954,
+          "miss_unknown": 249,
+          "reserve": 39,
+          "random_mean": 10.179245283018869,
+          "random_variance": 7.222449520485234,
+          "free": {
+            "lead": {
+              "hits": 38,
+              "unknown": 64,
+              "unknown_hits": 23
+            },
+            "history": {
+              "hits": 41,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 34,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 34,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 35,
+              "unknown": 39,
+              "unknown_hits": 16
+            },
+            "history": {
+              "hits": 43,
+              "unknown": 39,
+              "unknown_hits": 16
+            },
+            "boost": {
+              "hits": 27,
+              "unknown": 39,
+              "unknown_hits": 9
+            },
+            "recent": {
+              "hits": 29,
+              "unknown": 39,
+              "unknown_hits": 9
+            }
+          }
+        },
+        {
+          "date": "2016-06-08",
+          "slots": 100,
+          "total": 2609,
+          "absent": 628,
+          "unknown": 1043,
+          "miss_unknown": 240,
+          "reserve": 40,
+          "random_mean": 9.204218600191755,
+          "random_variance": 6.821052237990811,
+          "free": {
+            "lead": {
+              "hits": 27,
+              "unknown": 61,
+              "unknown_hits": 11
+            },
+            "history": {
+              "hits": 40,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 31,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 36,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 28,
+              "unknown": 40,
+              "unknown_hits": 7
+            },
+            "history": {
+              "hits": 31,
+              "unknown": 40,
+              "unknown_hits": 7
+            },
+            "boost": {
+              "hits": 28,
+              "unknown": 40,
+              "unknown_hits": 7
+            },
+            "recent": {
+              "hits": 30,
+              "unknown": 40,
+              "unknown_hits": 7
+            }
+          }
+        }
+      ],
+      "total": {
+        "slots": 800,
+        "total": 20509,
+        "absent": 5397,
+        "unknown": 8745,
+        "miss_unknown": 2242,
+        "reserve": 341,
+        "random_mean": 87.28208061566997,
+        "random_variance": 62.344980894444916,
+        "free": {
+          "lead": {
+            "hits": 219,
+            "unknown": 514,
+            "unknown_hits": 129
+          },
+          "history": {
+            "hits": 329,
+            "unknown": 0,
+            "unknown_hits": 0
+          },
+          "boost": {
+            "hits": 317,
+            "unknown": 0,
+            "unknown_hits": 0
+          },
+          "recent": {
+            "hits": 324,
+            "unknown": 0,
+            "unknown_hits": 0
+          }
+        },
+        "quota": {
+          "lead": {
+            "hits": 228,
+            "unknown": 341,
+            "unknown_hits": 90
+          },
+          "history": {
+            "hits": 296,
+            "unknown": 341,
+            "unknown_hits": 90
+          },
+          "boost": {
+            "hits": 292,
+            "unknown": 341,
+            "unknown_hits": 95
+          },
+          "recent": {
+            "hits": 300,
+            "unknown": 341,
+            "unknown_hits": 94
+          }
+        }
+      }
+    },
+    "200": {
+      "daily": [
+        {
+          "date": "2016-05-30",
+          "slots": 200,
+          "total": 2729,
+          "absent": 791,
+          "unknown": 1236,
+          "miss_unknown": 349,
+          "reserve": 91,
+          "random_mean": 25.694983818770226,
+          "random_variance": 17.09590227788499,
+          "free": {
+            "lead": {
+              "hits": 48,
+              "unknown": 137,
+              "unknown_hits": 34
+            },
+            "history": {
+              "hits": 79,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 85,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 81,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 51,
+              "unknown": 91,
+              "unknown_hits": 23
+            },
+            "history": {
+              "hits": 77,
+              "unknown": 91,
+              "unknown_hits": 23
+            },
+            "boost": {
+              "hits": 83,
+              "unknown": 91,
+              "unknown_hits": 29
+            },
+            "recent": {
+              "hits": 84,
+              "unknown": 91,
+              "unknown_hits": 32
+            }
+          }
+        },
+        {
+          "date": "2016-05-31",
+          "slots": 200,
+          "total": 2477,
+          "absent": 599,
+          "unknown": 1087,
+          "miss_unknown": 247,
+          "reserve": 88,
+          "random_mean": 19.996320147194112,
+          "random_variance": 14.214627596794708,
+          "free": {
+            "lead": {
+              "hits": 44,
+              "unknown": 138,
+              "unknown_hits": 28
+            },
+            "history": {
+              "hits": 70,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 72,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 70,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 46,
+              "unknown": 88,
+              "unknown_hits": 18
+            },
+            "history": {
+              "hits": 61,
+              "unknown": 88,
+              "unknown_hits": 18
+            },
+            "boost": {
+              "hits": 56,
+              "unknown": 88,
+              "unknown_hits": 22
+            },
+            "recent": {
+              "hits": 64,
+              "unknown": 88,
+              "unknown_hits": 22
+            }
+          }
+        },
+        {
+          "date": "2016-06-01",
+          "slots": 200,
+          "total": 2545,
+          "absent": 654,
+          "unknown": 1190,
+          "miss_unknown": 325,
+          "reserve": 94,
+          "random_mean": 25.672268907563023,
+          "random_variance": 17.201332816310615,
+          "free": {
+            "lead": {
+              "hits": 51,
+              "unknown": 139,
+              "unknown_hits": 35
+            },
+            "history": {
+              "hits": 66,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 75,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 73,
+              "unknown": 1,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 56,
+              "unknown": 94,
+              "unknown_hits": 23
+            },
+            "history": {
+              "hits": 63,
+              "unknown": 94,
+              "unknown_hits": 23
+            },
+            "boost": {
+              "hits": 68,
+              "unknown": 94,
+              "unknown_hits": 26
+            },
+            "recent": {
+              "hits": 62,
+              "unknown": 94,
+              "unknown_hits": 24
+            }
+          }
+        },
+        {
+          "date": "2016-06-02",
+          "slots": 200,
+          "total": 2502,
+          "absent": 666,
+          "unknown": 1084,
+          "miss_unknown": 269,
+          "reserve": 87,
+          "random_mean": 21.589483394833948,
+          "random_variance": 14.942982183467153,
+          "free": {
+            "lead": {
+              "hits": 61,
+              "unknown": 128,
+              "unknown_hits": 36
+            },
+            "history": {
+              "hits": 77,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 83,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 81,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 70,
+              "unknown": 87,
+              "unknown_hits": 25
+            },
+            "history": {
+              "hits": 70,
+              "unknown": 87,
+              "unknown_hits": 25
+            },
+            "boost": {
+              "hits": 76,
+              "unknown": 87,
+              "unknown_hits": 27
+            },
+            "recent": {
+              "hits": 75,
+              "unknown": 87,
+              "unknown_hits": 23
+            }
+          }
+        },
+        {
+          "date": "2016-06-03",
+          "slots": 200,
+          "total": 2255,
+          "absent": 630,
+          "unknown": 977,
+          "miss_unknown": 252,
+          "reserve": 87,
+          "random_mean": 22.44012282497441,
+          "random_variance": 15.184792494604109,
+          "free": {
+            "lead": {
+              "hits": 59,
+              "unknown": 118,
+              "unknown_hits": 32
+            },
+            "history": {
+              "hits": 75,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 76,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 70,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 65,
+              "unknown": 87,
+              "unknown_hits": 25
+            },
+            "history": {
+              "hits": 69,
+              "unknown": 87,
+              "unknown_hits": 25
+            },
+            "boost": {
+              "hits": 62,
+              "unknown": 87,
+              "unknown_hits": 23
+            },
+            "recent": {
+              "hits": 61,
+              "unknown": 87,
+              "unknown_hits": 22
+            }
+          }
+        },
+        {
+          "date": "2016-06-06",
+          "slots": 200,
+          "total": 2915,
+          "absent": 777,
+          "unknown": 1174,
+          "miss_unknown": 311,
+          "reserve": 81,
+          "random_mean": 21.457410562180577,
+          "random_variance": 14.697455692804082,
+          "free": {
+            "lead": {
+              "hits": 70,
+              "unknown": 106,
+              "unknown_hits": 35
+            },
+            "history": {
+              "hits": 73,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 81,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 81,
+              "unknown": 1,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 71,
+              "unknown": 81,
+              "unknown_hits": 23
+            },
+            "history": {
+              "hits": 72,
+              "unknown": 81,
+              "unknown_hits": 23
+            },
+            "boost": {
+              "hits": 88,
+              "unknown": 81,
+              "unknown_hits": 28
+            },
+            "recent": {
+              "hits": 85,
+              "unknown": 81,
+              "unknown_hits": 29
+            }
+          }
+        },
+        {
+          "date": "2016-06-07",
+          "slots": 200,
+          "total": 2477,
+          "absent": 652,
+          "unknown": 954,
+          "miss_unknown": 249,
+          "reserve": 77,
+          "random_mean": 20.09748427672956,
+          "random_variance": 13.66750157401842,
+          "free": {
+            "lead": {
+              "hits": 65,
+              "unknown": 132,
+              "unknown_hits": 43
+            },
+            "history": {
+              "hits": 74,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 66,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 67,
+              "unknown": 4,
+              "unknown_hits": 1
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 65,
+              "unknown": 77,
+              "unknown_hits": 29
+            },
+            "history": {
+              "hits": 78,
+              "unknown": 77,
+              "unknown_hits": 29
+            },
+            "boost": {
+              "hits": 66,
+              "unknown": 77,
+              "unknown_hits": 24
+            },
+            "recent": {
+              "hits": 64,
+              "unknown": 77,
+              "unknown_hits": 23
+            }
+          }
+        },
+        {
+          "date": "2016-06-08",
+          "slots": 200,
+          "total": 2609,
+          "absent": 628,
+          "unknown": 1043,
+          "miss_unknown": 240,
+          "reserve": 80,
+          "random_mean": 18.40843720038351,
+          "random_variance": 13.098052453011267,
+          "free": {
+            "lead": {
+              "hits": 51,
+              "unknown": 121,
+              "unknown_hits": 23
+            },
+            "history": {
+              "hits": 63,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "boost": {
+              "hits": 67,
+              "unknown": 0,
+              "unknown_hits": 0
+            },
+            "recent": {
+              "hits": 65,
+              "unknown": 0,
+              "unknown_hits": 0
+            }
+          },
+          "quota": {
+            "lead": {
+              "hits": 53,
+              "unknown": 80,
+              "unknown_hits": 13
+            },
+            "history": {
+              "hits": 57,
+              "unknown": 80,
+              "unknown_hits": 13
+            },
+            "boost": {
+              "hits": 51,
+              "unknown": 80,
+              "unknown_hits": 12
+            },
+            "recent": {
+              "hits": 54,
+              "unknown": 80,
+              "unknown_hits": 12
+            }
+          }
+        }
+      ],
+      "total": {
+        "slots": 1600,
+        "total": 20509,
+        "absent": 5397,
+        "unknown": 8745,
+        "miss_unknown": 2242,
+        "reserve": 685,
+        "random_mean": 175.35651113262935,
+        "random_variance": 120.10264708889534,
+        "free": {
+          "lead": {
+            "hits": 449,
+            "unknown": 1019,
+            "unknown_hits": 266
+          },
+          "history": {
+            "hits": 577,
+            "unknown": 0,
+            "unknown_hits": 0
+          },
+          "boost": {
+            "hits": 605,
+            "unknown": 0,
+            "unknown_hits": 0
+          },
+          "recent": {
+            "hits": 588,
+            "unknown": 6,
+            "unknown_hits": 1
+          }
+        },
+        "quota": {
+          "lead": {
+            "hits": 477,
+            "unknown": 685,
+            "unknown_hits": 179
+          },
+          "history": {
+            "hits": 547,
+            "unknown": 685,
+            "unknown_hits": 179
+          },
+          "boost": {
+            "hits": 550,
+            "unknown": 685,
+            "unknown_hits": 191
+          },
+          "recent": {
+            "hits": 549,
+            "unknown": 685,
+            "unknown_hits": 187
+          }
+        }
+      }
+    }
+  },
+  "lag7": {
+    "unknown": 9301,
+    "quality": {
+      "auc": 0.559642,
+      "ap": 0.313828,
+      "brier": 0.194585
+    },
+    "hits": 310
+  },
+  "fiction": [
+    {
+      "longest": 40,
+      "rate": 0.142857,
+      "boost": 0.338317,
+      "recent": 0.367408
+    },
+    {
+      "longest": 7,
+      "rate": 0.428571,
+      "boost": 0.430494,
+      "recent": 0.428897
+    },
+    {
+      "longest": 20,
+      "rate": 0.25,
+      "boost": 0.309701,
+      "recent": 0.309545
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.csv
+*.zip
+*.pdf
+*.tex
+.env
+replay-results.json
