@@ -21,4 +21,6 @@ for k,cap in db['capacity'].items():
             if group=='free' and method!='recent':
                 assert result['hits']==original['capacity'][k]['counts'][method]
 assert json.dumps(db,separators=(',',':')) in (root/'index.html').read_text()
+assert (root/'index.html').read_bytes() == (root/'v3/index.html').read_bytes()
+assert (root/'template.html').read_text().replace('__DATA__', json.dumps(db, separators=(',', ':'))) == (root/'index.html').read_text()
 print('All aggregated results and demo data match.')

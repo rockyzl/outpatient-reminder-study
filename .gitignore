@@ -6,3 +6,4 @@ __pycache__/
 *.tex
 .env
 replay-results.json
+node_modules/
