@@ -7,15 +7,23 @@ assert.equal(fs.readFileSync(__dirname+'/v3/index.html','utf8'),html);
 const first=new JSDOM(html,{runScripts:'dangerously',url:'https://localhost/',virtualConsole:v}).window;
 assert.equal(first.document.documentElement.lang,'en');
 assert.match(first.document.querySelector('#brand').textContent,/V3/);
-assert.equal(first.document.querySelector('#links a').href,'https://github.com/rockyzl/outpatient-reminder-study/tree/v3.0.0');
+assert.equal(first.document.querySelector('#links a').href,'https://github.com/rockyzl/outpatient-reminder-study/tree/v3.1.0');
+assert.equal(first.document.querySelector('#winner').dataset.leaders,'history');
+assert.equal(first.document.querySelector('.best .rate').textContent,'41.1%');
+assert.match(first.document.querySelector('#edge').textContent,/329 of 800.*5 more/);
 first.close();
 for(const language of ['zh','en']){
  const w=new JSDOM(html,{runScripts:'dangerously',url:'https://localhost/#'+language,virtualConsole:v}).window;
  const q=sel=>w.document.querySelector(sel),all=sel=>Array.from(w.document.querySelectorAll(sel));
  assert.deepEqual(errs,[]);assert(w.document.documentElement.lang.startsWith(language));
  for(const a of all('#journey a'))assert(q(a.hash));
- assert.equal(all('#journey a').length,4);
- for(const [i,f] of ['longest','rate','recent'].entries()){
+ assert.deepEqual(all('#journey a').map(a=>a.hash),['#test','#example','#calls','#slots']);
+ assert.equal(all('h1').length,1);
+ assert(q('#result').compareDocumentPosition(q('#rank')) & w.Node.DOCUMENT_POSITION_FOLLOWING);
+ assert.equal(q('#rank [aria-pressed=true]').dataset.v,'1');
+ assert.equal(all('#rank button').length,4);
+ assert(!q('body').textContent.includes('更更新模型'));
+ for(const [i,f] of ['longest','rate','boost','recent'].entries()){
    q('#rank [data-v="'+i+'"]').click();
    const scores=data.fiction.map(x=>x[f]);
    assert.equal(all('.slip').indexOf(q('.slip.active')),scores.indexOf(Math.max(...scores)));
@@ -26,10 +34,28 @@ for(const language of ['zh','en']){
   for(let d=-1;d<8;d++){
    q('#day').value=d;q('#day').dispatchEvent(new w.Event('change'));n++;
    const ref=(d<0?db.total:db.daily[d])[group];
+   const slots=(d<0?8:1)*cap;
+   const order=Object.keys(ref).sort((x,y)=>ref[y].hits-ref[x].hits);
+   const leaders=order.filter(key=>ref[key].hits===ref[order[0]].hits);
+   assert.deepEqual(all('.barrow').map(e=>e.dataset.method),order);
+   assert.deepEqual(all('.best').map(e=>e.dataset.method),leaders);
+   assert.equal(q('#winner').dataset.leaders,leaders.join(','));
+   assert(q('#headline').textContent.includes(String(cap)));
+   assert(q('.scope').textContent.includes(String(cap)));
+   assert(q('#edge').textContent.includes(String(ref[order[0]].hits)));
+   assert(q('#recap').textContent.includes(q('.best .rate').textContent));
+   assert.equal(q('#cap [aria-pressed=true]').dataset.v,String(cap));
+   q('#explain').click();
+   assert.equal(q('#rank [aria-pressed=true]').textContent,q('.best .method').textContent);
+   assert(!/(NaN|undefined|Infinity)/.test(q('main').textContent));
+   if(leaders.length>1) assert.match(q('#winner').textContent,/并列|tie/);
    for(const key of ['lead','history','boost','recent']){
     const row=q('[data-method="'+key+'"]');
     assert.equal(parseInt(row.querySelector('.hit').textContent),ref[key].hits);
-    assert.equal(+row.querySelector('.unseen').textContent,ref[key].unknown);
+    assert.equal(+q('.unseen[data-rule="'+key+'"]').textContent,ref[key].unknown);
+    assert.equal(row.querySelector('.hit small').textContent,'/ '+slots.toLocaleString('en-US'));
+    assert.equal(row.querySelector('.rate').textContent,(ref[key].hits*100/slots).toLocaleString('en-US',{minimumFractionDigits:1, maximumFractionDigits:1})+'%');
+    assert(Math.abs(parseFloat(row.querySelector('.track i').style.width) - ref[key].hits*100/slots)<0.001);
    }
    const whole=d<0?db.total:db.daily[d];
    const coverage=q('#daynote .decision').textContent;

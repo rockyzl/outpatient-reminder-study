@@ -17,7 +17,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,
 nav button{min-height:36px;font-size:14px;padding:6px 13px}
 h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.03em;line-height:1.2;text-wrap:balance}h1{font-size:clamp(32px,4.3vw,48px);margin:10px 0 12px}h2{font-size:clamp(25px,3.5vw,35px);margin:9px 0 12px}h3{font-size:20px;line-height:1.35}html:lang(en) h1,html:lang(en) h2{font-family:Georgia,serif;font-weight:500}
 .intro{font-size:17px;max-width:810px;color:var(--sub)}.eyebrow{font-size:13px;font-weight:750;color:var(--pine);letter-spacing:.05em}.step{font-family:Consolas,monospace;margin-right:8px}.hero{padding-top:32px}
-.options{gap:8px;flex-wrap:wrap}.choose{margin:22px 0 17px;flex-wrap:wrap;gap:12px}.choose .options{display:grid;grid-template-columns:repeat(3,1fr);min-width:51%}.label{font-weight:650;font-size:15px}.fine{font-size:14px;color:var(--sub)}.slips{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.options{gap:8px;flex-wrap:wrap}.choose{margin:22px 0 17px;flex-wrap:wrap;gap:12px}.choose .options{display:grid;grid-template-columns:repeat(4,1fr);min-width:51%}.label{font-weight:650;font-size:15px}.fine{font-size:14px;color:var(--sub)}.slips{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .slip{position:relative;border:1px solid #c9d7d2;background:white;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .patient{font-size:19px;font-weight:700;display:flex;align-items:center;gap:9px}.avatar{display:grid;place-items:center;font:700 15px/1 Consolas,monospace;border-radius:100%;width:34px;height:34px;color:#243a50;background:#dfe9f3}
 .active .avatar{background:var(--pine);color:white}.active{border-color:var(--pine);box-shadow:inset 0 0 0 1px var(--pine);background:#f3fbf6}
@@ -30,19 +30,15 @@ h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.03em;line-height:1.2;text-wrap:balanc
 .ticket b{font:700 22px/1.25 "Segoe UI",sans-serif;color:var(--ink)}.active .ticket{background:#def1e6;color:var(--pine);border-color:var(--pine);margin:0 1px 1px;border-radius:0 0 14px 14px}.active .ticket b{color:var(--pine)}
 .outcome{align-items:flex-start;padding:18px 0 4px;gap:12px}.outcome b{color:var(--pine)}.outcome svg{color:var(--pine);margin-top:2px}
 details{border-top:1px solid var(--border);padding:14px 0}details p{margin-top:9px;font-size:15px;color:var(--sub)}.mini{margin-top:6px;border:none;padding:5px 0 14px}summary{font-weight:650;color:#175a52;cursor:pointer;line-height:1.45}summary:hover{text-decoration:underline}details[open] summary{margin-bottom:10px}
-#test{scroll-margin:18px;margin-top:16px;border-top:1px solid #aebfbf;padding-top:27px}.controls{display:grid;align-items:start;grid-template-columns:1fr .85fr 1.32fr;gap:20px;border-bottom:1px solid var(--border);margin-top:24px;padding-bottom:21px}
+#test{scroll-margin:16px;padding-top:27px}
+.controls{display:grid;align-items:center;grid-template-columns:1fr .82fr 1.48fr;gap:30px;margin:22px 0 16px}
 .controls .label,.controls label small{display:block}.controls .label{margin-bottom:8px}#cap{display:grid;grid-template-columns:repeat(3,1fr)}#cap button{padding-inline:10px}select{width:100%}
 .check{cursor:pointer;gap:9px;align-items:flex-start}.check input{width:20px;height:20px;margin:2px 0;accent-color:var(--pine);flex:none;cursor:pointer}.check b{font-size:15px}.check small{margin-top:2px;line-height:1.4}
-.panel{background:white;border:1px solid var(--border);border-radius:18px;margin:21px 0;padding:24px 26px}
-.verdict{background:var(--ink);color:white;border-radius:16px;padding:20px 24px;display:grid;gap:18px;grid-template-columns:1.5fr 1fr;align-items:center;margin:18px 0}.verdict span{color:#b0edcf;font-size:14px}.verdict h3{font-size:22px;margin-top:4px}.verdict p{font-size:14px;color:#ecf5f6}
-.gridrow{display:grid;grid-template-columns:1.35fr 2.4fr 1fr 1fr;align-items:center;column-gap:15px;padding:15px 0;border-bottom:1px solid #e5ecea}.gridrow .right{text-align:right}.legend{font-size:13px;color:var(--sub);padding:12px 0 8px;align-items:end}
-.method{font-weight:650;font-size:15px}.track{border-radius:5px;background:#edf1f3;height:16px;overflow:hidden}.track i{display:block;height:100%;border-radius:4px;background:#839da5}.best .track i{background:var(--pine)}.best .method,.best .hit{color:var(--pine)}
-.hit{font-size:21px;font-weight:750;white-space:nowrap;text-align:right}.hit small{font-size:13px;font-weight:500;color:var(--sub)}.unseen{text-align:right;font-weight:600}.aside{display:flex;align-items:flex-start;gap:10px;margin-top:16px;padding:14px 16px;background:#f5f5ed;border-radius:10px;font-size:15px}.aside svg{margin-top:2px}
 .impact{border-left:3px solid var(--pine);padding:0 0 0 14px;margin:20px 0;font-size:16px}.impact b{color:var(--pine)}.brief{flex-wrap:wrap;color:var(--sub);font-size:14px;margin:13px 0}.brief b{color:var(--ink)}.notes{margin:24px 0 32px}
 footer{padding-top:16px;border-top:1px solid var(--border);padding-bottom:34px}footer a{margin:8px 16px 8px 0;display:inline-block;font-size:14px} .sources{font-size:13px;color:var(--sub)}
-@media(max-width:830px){main,nav,footer{padding-inline:20px}.slips{gap:10px}.top,.ticket,.body{padding-inline:11px}.history i{display:none}.controls{grid-template-columns:1fr 1fr}.check{grid-column:1/3}.choose .options{width:100%}.verdict{grid-template-columns:1fr;gap:8px}.panel{padding:18px}.choose button{padding:10px 6px}.gridrow{column-gap:8px;grid-template-columns:1.25fr 1.45fr 1fr 1fr}}
-@media(max-width:650px){nav{height:59px}nav a{display:none}main,nav,footer{padding-inline:15px}.hero{padding-top:21px}h1{font-size:30px}.intro{font-size:16px}.choose{margin:16px 0 12px;gap:7px}.choose button{font-size:14px;min-height:45px}.slips{grid-template-columns:1fr;gap:8px}.slip{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;align-items:stretch;border-radius:12px}.top{flex-direction:column;justify-content:center;gap:3px;padding:8px 0}.patient{font-size:16px}.avatar{display:none}.tab{font-size:12px}.tab svg{display:none}.body{padding:9px 11px 9px 0}.stats{padding:1px 0;font-size:13px;gap:4px}.stats b,.history small{font-size:14px}.ticket{flex-direction:column;justify-content:center;align-items:center;gap:2px;border:0;border-left:1px dashed #bbcfc9;padding:7px 3px;font-size:12px;text-align:center}.ticket b{font-size:19px}.active .ticket{margin:1px 1px 1px 0;border-radius:0 10px 10px 0}.outcome{font-size:15px;padding-top:12px}.outcome svg{display:none}.mini{padding:2px 0 8px;font-size:14px}.panel{padding:14px;margin-top:14px}#test{margin-top:13px;padding-top:22px}.controls{margin-top:17px;gap:13px 9px}.controls .label{font-size:14px}#cap{gap:3px}#cap button{padding-inline:5px;font-size:14px}select{padding:9px 4px;font-size:14px}
-.gridrow{grid-template-columns:1.6fr 1fr .85fr;column-gap:6px;padding:11px 0 8px;row-gap:6px}.track{grid-area:2/1/3/4;height:8px}.hit{font-size:18px}.hit small{display:none}.method{font-size:14px}.legend{font-size:12px;line-height:1.3}.legend div:nth-child(2){display:none}.verdict{padding:14px 16px}.verdict h3{font-size:19px}.fine{font-size:13px}.aside{padding:12px;font-size:14px}.aside svg{display:none}html:lang(en) .body .stats{display:block;line-height:1.25}html:lang(en) .stats b,html:lang(en) .history{display:block}html:lang(en) .stats span{font-size:12px}}
+@media(max-width:830px){main,nav,footer{padding-inline:20px}.slips{gap:10px}.top,.ticket,.body{padding-inline:11px}.history i{display:none}.controls{grid-template-columns:1fr 1fr}.check{grid-column:1/3}.choose .options{width:100%}.choose button{padding:10px 6px}.choose .options{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){nav{height:59px}nav a{display:none}main,nav,footer{padding-inline:15px}.hero{padding-top:21px}h1{font-size:30px}.intro{font-size:16px}.choose{margin:16px 0 12px;gap:7px}.choose button{font-size:14px;min-height:45px}.slips{grid-template-columns:1fr;gap:8px}.slip{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;align-items:stretch;border-radius:12px}.top{flex-direction:column;justify-content:center;gap:3px;padding:8px 0}.patient{font-size:16px}.avatar{display:none}.tab{font-size:12px}.tab svg{display:none}.body{padding:9px 11px 9px 0}.stats{padding:1px 0;font-size:13px;gap:4px}.stats b,.history small{font-size:14px}.ticket{flex-direction:column;justify-content:center;align-items:center;gap:2px;border:0;border-left:1px dashed #bbcfc9;padding:7px 3px;font-size:12px;text-align:center}.ticket b{font-size:19px}.active .ticket{margin:1px 1px 1px 0;border-radius:0 10px 10px 0}.outcome{font-size:15px;padding-top:12px}.outcome svg{display:none}.mini{padding:2px 0 8px;font-size:14px}#test{padding-top:19px}.controls{margin-top:15px;gap:13px 9px}.controls .label{font-size:14px}#cap{gap:3px}#cap button{padding-inline:5px;font-size:14px}select{padding:9px 4px;font-size:14px}.fine{font-size:13px}
+html:lang(en) .body .stats{display:block;line-height:1.25}html:lang(en) .stats b,html:lang(en) .history{display:block}html:lang(en) .stats span{font-size:12px}}
 @media(max-width:380px){.slip{grid-template-columns:58px minmax(0,1fr) 79px}.stats{font-size:12px}.stats b,.history small{font-size:12px}.choose button{font-size:13px}.name{gap:6px}.body{padding-right:6px}.ticket{font-size:11px}.ticket b{font-size:17px}}
 .journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:22px}
 .journey a{background:#edf3f0;text-decoration:none;font-size:14px;padding:10px 14px;border:1px solid var(--border);border-radius:8px;line-height:1.4}
@@ -66,59 +62,203 @@ footer{padding-top:16px;border-top:1px solid var(--border);padding-bottom:34px}f
 @media(max-width:680px){.pair{grid-template-columns:1fr}.journey{grid-template-columns:1fr 1fr}.journey a{font-size:13px;padding:9px}.miniStats{gap:8px;font-size:13px}.miniStats .em{font-size:18px}.pair>div{padding:15px}.pilot h2{overflow-wrap:anywhere}.pilot label{font-size:15px} .pilot .em{font-size:20px}}
 
 .pilot a{white-space:nowrap}.pilot .mini{margin-block:12px}
+/* Lead with the clinic's decision. Keep the chart on a fixed 0–100% scale. */
+#recap{display:none}
+@media(max-width:760px){#recap{display:block;margin:0 0 13px;font-size:14px;font-weight:650}}
+#question .intro{max-width:930px}
+#question,#rule,#edge{word-break:normal;text-wrap:pretty}
+#result{scroll-margin:10px}
+#question .intro b{color:var(--pine)}
+#result{display:grid;grid-template-columns:40% 60%;margin-top:21px;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--border)}
+.answer{display:flex;flex-direction:column;align-items:flex-start;background:#084d43;color:white;padding:25px 28px;line-height:1.48}
+.answerhead{color:#c4efdb;font-size:14px;font-weight:600}
+.answer h2{margin:6px 0 13px;font-size:clamp(27px,3vw,36px)}
+.answer a{margin-top:auto;color:#ddffda;font-size:15px;font-weight:650}
+#edge{border-top:1px solid #ffffff45;margin:16px 0;padding-top:14px;font-weight:600}
+.board{padding:22px 27px 19px;display:flex;flex-direction:column;justify-content:center}
+.scope{font-size:15px;font-weight:650;margin-bottom:11px}
+.columns,.barrow{display:grid;grid-template-columns:minmax(0,1fr) 104px 72px;column-gap:10px;align-items:baseline}
+.columns{font-size:13px;color:var(--sub);padding-bottom:4px;border-bottom:1px solid var(--border)}
+.columns span:not(:first-child),.hit,.rate{text-align:right}
+.barrow{padding:6px 0 2px;line-height:1.4;row-gap:3px}
+.method,.hit{font-size:15px;font-weight:600}
+.hit small{font-size:14px;color:var(--sub);font-weight:400}
+.rate{font-size:19px}
+.track{grid-column:1/-1;height:6px;background:#ecf0f0;border-radius:3px}
+.track i{display:block;height:100%;background:#8097ab;border-radius:3px}
+.best{color:var(--pine)}
+.best .track i{background:#058160}
+.best .method{font-weight:bold}
+.limit{margin-top:12px;color:var(--sub);font-size:14px;line-height:1.4}
+.reach{padding:12px 17px;background:#fff3e5;border-left:4px solid #c0762d;color:#623609;font-size:15px}
+#audit{margin-top:10px;border:0}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);background:#eef4f2;padding:13px;gap:14px;margin-top:14px;font-size:14px}
+.counts b{display:block;font-size:21px}
+#example{scroll-margin:8px}
+#journey{margin-top:10px}
+@media(max-width:930px){
+ .answer{padding:21px}.board{padding:19px}.controls{gap:15px}
+ .choose button{padding-inline:9px}
+}
+@media(max-width:760px){
+ #result{grid-template-columns:1fr;margin-top:16px}
+ .answer h2{margin:4px 0 8px}
+ #edge{padding-top:9px;margin:10px 0}
+ .answer{padding:16px 18px;font-size:15px}
+ .board{padding:14px 18px}
+ .scope{margin-bottom:9px;font-size:14px}
+ .counts{grid-template-columns:repeat(2,1fr)}
+ .intro{line-height:1.45}
+}
+@media(max-width:480px){
+ .columns,.barrow{grid-template-columns:minmax(0,1fr) 92px 57px;column-gap:4px}
+ .columns{font-size:12px}.rate{font-size:16px}
+ .board{padding-inline:13px}
+ .method,.hit,.hit small{font-size:13px}
+ .scope,.limit{font-size:13px}
+ .answerhead{font-size:13px}
+ nav strong{font-size:14px}
+ .reach{padding:11px 13px;font-size:14px}
+}
+@media(max-width:365px){
+ .columns,.barrow{grid-template-columns:minmax(0,1fr) 83px 49px}
+ .method,.hit small{font-size:12px}
+ .symbol{display:none}
+}
 </style></head>
 <body>
-<header><nav><div class="name"><span class="symbol" id="symbol"></span><strong id="brand"></strong></div><div class="name"><a href="#test" id="goto"></a><button id="lang">English</button></div></nav></header>
-<main><div class="journey" id="journey"></div>
-<div class="hero"><div id="example"></div><div class="line choose"><div class="label" id="choose"></div><div class="options" id="rank"></div></div>
-<div id="illustration" aria-live="polite"></div><details class="mini"><summary id="scores"></summary><div id="logic"></div></details></div>
-<section id="test"><div id="question"></div>
-<div class="controls"><div><span id="budget" class="label"></span><div class="options" id="cap"></div></div>
-<label><span id="dates" class="label"></span><select id="day"></select></label>
-<label class="check"><input type="checkbox" id="protect"><span><b id="fairLabel"></b><small class="fine" id="fairHelp"></small></span></label></div>
-<div aria-live="polite" id="result"></div>
-<div id="daynote" aria-live="polite"></div><div id="more" class="notes"></div></section><section id="calls" class="pilot"></section><section id="slots" class="pilot"></section></main><footer id="links"></footer>
+<header><nav><div class="name"><span class="symbol" id="symbol"></span><strong id="brand"></strong></div><div class="name"><a href="#example" id="goto"></a><button id="lang">English</button></div></nav></header>
+<main>
+<section id="test" aria-labelledby="headline">
+  <div id="question"></div>
+  <div id="result" aria-live="polite" aria-atomic="true"></div>
+  <div class="controls">
+    <div><span id="budget" class="label"></span><div class="options" id="cap" role="group" aria-labelledby="budget"></div></div>
+    <label><span id="dates" class="label"></span><select id="day"></select></label>
+    <label class="check"><input type="checkbox" id="protect"><span><b id="fairLabel"></b><small class="fine" id="fairHelp"></small></span></label>
+  </div>
+  <a href="#result" id="recap"></a>
+  <div class="reach" id="reach"></div>
+  <details id="audit"><summary id="auditTitle"></summary><div id="coverage"></div><div id="daynote"></div></details>
+</section>
+<div class="journey" id="journey"></div>
+<section class="hero" id="example">
+  <div id="exampleTitle"></div>
+  <div class="line choose"><div class="label" id="choose"></div><div class="options" id="rank" role="group" aria-labelledby="choose"></div></div>
+  <div id="illustration" aria-live="polite"></div>
+  <details class="mini"><summary id="scores"></summary><div id="logic"></div></details>
+  <div id="more" class="notes"></div>
+</section>
+<section id="calls" class="pilot"></section>
+<section id="slots" class="pilot"></section>
+</main><footer id="links"></footer>
 <script>const db=__DATA__;
 const $=k=>document.getElementById(k),put=(k,s)=>$(k).innerHTML=s,t=(a,b)=>en?b:a,num=x=>x.toLocaleString('en-US'),pct=x=>(100*x).toFixed(1)+'%';
-let en=location.hash!=='#zh',method=0,k=100,day=-1,quota=false;
+let en=location.hash!=='#zh',method=1,k=100,day=-1,quota=false;
 const icon=(d)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
 const phone=icon('<path d="M7.4 2.8 10 8.2 7.6 10.6c1.4 2.9 3 4.5 5.9 5.9l2.4-2.4 5.3 2.6-.5 3.8c-.1.7-.6 1.2-1.4 1.2C10 21 3 14 2.3 4.7c0-.8.5-1.3 1.2-1.4Z"/>');
 const info=icon('<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.1"/>');
 const arr=icon('<path d="M3 12h17m-6-6 6 6-6 6"/>');
-const ids=['lead','history','boost','recent'],names=()=>t(['等得最久','历史缺席率','原模型','加近期记录的模型'],['Longest wait','History rule','Original model','Model with recent visits']);
+const ids=['lead','history','boost','recent'];
+const names=()=>t(['等待最久','历史缺席率','原模型','更新模型'],['Longest wait','Past absence rate','Original model','Updated model']);
+const nameOf=id=>names()[ids.indexOf(id)];
+const precision=(hits,n)=>(Math.round(1000*hits/n)/10).toFixed(1)+'%';
+const rankBy=()=>t([
+  '从预约到就诊间隔最长的人排在前面。',
+  '过去缺席比例越高，越优先。记录少时做适当调整，同分时先选等得久的人。',
+  '用等待天数、星期几、当天预约数和出席记录预测缺席风险，分数高的排在前面。',
+  '在原模型的基础上加入上次是否出席、距今多久和近两周的记录，按预测风险从高到低排。'
+],[
+  'Rank the longest gaps between booking and appointment first.',
+  'Rank higher past no-show rates first. Adjust for short histories and break ties by longer wait.',
+  'Rank by predicted risk using booking lead time, weekday, visit count and attendance history.',
+  'Rank by predicted risk using the original inputs plus the last outcome, time since that visit and a two-week history.'
+]);
 const options=(id,values,selected,labels)=>{put(id,values.map((x,j)=>'<button data-v="'+x+'" aria-pressed="'+(x===selected)+'">'+labels[j]+'</button>').join(''))};
 const dt=d=>en?['May','Jun'][+d.slice(5,7)-5]+' '+Number(d.slice(8)):Number(d.slice(5,7))+' 月 '+Number(d.slice(8))+' 日';
 function example(){
 const people=t(['小林','小陈','小周'],['Alex','Sam','Jo']),history=t(['3 次都来','3 次缺 2 次','没有记录'],['3 of 3 attended','2 of 3 missed','No record']);
-const key=['longest','rate','recent'][method],values=db.fiction.map(a=>a[key]),idx=values.indexOf(Math.max(...values));
+const key=['longest','rate','boost','recent'][method],values=db.fiction.map(a=>a[key]),idx=values.indexOf(Math.max(...values));
 const slips=db.fiction.map((a,i)=>{
- const hit=idx===i,days=t(a.longest+' 天',a.longest+' days'),desc=t(['联系顺序','历史分数','模型分数'],['Call order','History score','Model score'])[method];
+ const hit=idx===i,days=t(a.longest+' 天',a.longest+' days'),desc=t(['联系顺序','历史分数','模型分数','模型分数'],['Call order','History score','Model score','Model score'])[method];
  const dots=[['yes','yes','yes'],['yes','no','no'],[]][i].map(d=>'<i class="'+d+'" aria-hidden="true">'+(d==='yes'?'✓':'×')+'</i>').join('');
- return '<article class="slip '+(hit?'active':'')+'"><div class="top"><span class="patient"><span class="avatar">'+['A','B','C'][i]+'</span>'+people[i]+'</span>'+(hit?'<span class="tab">'+phone+t('先联系','Call first')+'</span>':'')+'</div><div class="body"><div class="stats"><span>'+t('提前预约','Booked ahead')+'</span><b>'+days+'</b></div><div class="stats"><span>'+t('过去','History')+'</span><div class="history">'+dots+'<small>'+history[i]+'</small></div></div></div><div class="ticket"><span>'+desc+'</span><b>'+(method===0?t('第 '+[1,3,2][i]+' 位',['1st','3rd','2nd'][i]):pct(values[i]))+'</b></div></article>'
+ return '<article class="slip '+(hit?'active':'')+'"><div class="top"><span class="patient"><span class="avatar">'+['A','B','C'][i]+'</span>'+people[i]+'</span>'+(hit?'<span class="tab">'+phone+t('先联系','Call first')+'</span>':'')+'</div><div class="body"><div class="stats"><span>'+t('提前预约','Booked ahead')+'</span><b>'+days+'</b></div><div class="stats"><span>'+t('过去','History')+'</span><div class="history">'+dots+'<small>'+history[i]+'</small></div></div></div><div class="ticket"><span>'+desc+'</span><b>'+(method===0?t('第 '+[1,3,2][i]+' 位',['1st','3rd','2nd'][i]):(100*values[i]).toFixed(2)+'%')+'</b></div></article>'
 }).join('');
-const why=t(['小林提前 40 天预约，等得最久。不过他过去 3 次都来了。试试按缺席记录排。','小陈只等了 7 天，过去 3 次却有 2 次没来。小周没有记录，所以从 25% 起算。','模型把近期缺席、等候天数和星期几一起考虑。小陈最近两次都没来，因此排在最前。'],['Alex waited 40 days, the longest of the three, and attended every previous appointment. Try the history rule.','Sam waited only 7 days but missed 2 of 3 appointments. Jo has no visible history and starts at 25%.','The model weighs recent absences alongside waiting time and weekday. Sam missed the last two visits and ranks first.'])[method];
-put('illustration','<div class="slips">'+slips+'</div><div class="outcome">'+arr+'<p><b>'+t('先联系'+people[idx]+'。','Call '+people[idx]+' first. ')+'</b>'+why+'</p></div>');
+const why=t([
+ '小林提前 40 天预约，等得最久。只看等待天数，他过去 3 次都来了也排第一。',
+ '小陈虽然只等了 7 天，但过去 3 次缺了 2 次。调整后的 42.86% 高于小周的 25% 和小林的 14.29%。',
+ '小陈的模型分数最高。模型给三人各打一个分，只用来决定先联系谁。',
+ '小陈最近两次都没来。加上近期记录后，他的分数变了，但仍排第一。'
+],[
+ 'Alex booked 40 days ahead. This rule puts Alex first even with perfect attendance.',
+ 'Sam waited just 7 days but missed 2 of 3 past visits. The adjusted rate of 42.86% beats Jo’s 25% and Alex’s 14.29%.',
+ 'Sam has the highest model score. Each score determines a place in line. We still need visit outcomes to grade the list.',
+ 'Sam missed the last two visits. Adding recent history changes the score but keeps Sam at the front.'
+])[method];
+put('illustration','<div class="slips">'+slips+'</div><div class="outcome">'+arr+'<p><b>'+t('先联系'+people[idx]+'。','Call '+people[idx]+' first. ')+'</b>'+rankBy()[method]+' '+why+'</p></div>');
 }
-function results(){dayReadout();
-const pack=db.capacity[k],a=day<0?pack.total:pack.daily[day],scores=a[quota?'quota':'free'],best=Math.max(...ids.map(m=>scores[m].hits)),winners=ids.filter(m=>scores[m].hits===best);
-const w=winners.map(id=>names()[ids.indexOf(id)]).join(t('与',' and '));
-const hits=a.free.recent.hits,change=scores.recent.hits-hits;
-put('fairHelp',t('按每天两组人数比例分配，本次给没有记录的人留 '+a.reserve+' 个名额。','Split by each group’s daily share. This reserves '+a.reserve+' slots for people without prior records.'));
-let label=day<0?t('全部 8 个门诊日','All 8 clinic days'):dt(a.date);
-let head=t(w+(winners.length>1?'并列第一':'排第一')+'，选中 '+best+' 个后来缺席的人次。',w+(winners.length>1?' tie at ':' leads with ')+best+' later misses.');
-let findings=quota?t('加近期记录的模型给没有记录的人分到 '+a.reserve+' 个名额，原来只有 '+a.free.recent.unknown+' 个。它找到的缺席人次从 '+hits+' 变成 '+scores.recent.hits+'。','The updated model now selects '+a.reserve+' people without prior records instead of '+a.free.recent.unknown+'. Misses found across both groups change from '+hits+' to '+scores.recent.hits+'.'):t('加近期记录的模型只选了 '+scores.recent.unknown+' 个查不到历史的人次。勾选上方的预留选项，看看谁能进入名单。','The updated model chose '+scores.recent.unknown+' with no record. Try reserving slots above to see who gains access.');
-let rows=ids.map((id,j)=>{let v=scores[id],top=v.hits===best;return '<div class="gridrow '+(top?'best':'')+'" data-method="'+id+'"><div class="method">'+names()[j]+'</div><div class="track"><i style="width:'+pct(v.hits/a.slots)+'"></i></div><div class="hit">'+v.hits+' <small>'+pct(v.hits/a.slots)+'</small></div><div class="unseen">'+v.unknown+'</div></div>'}).join('');
-let issue=t('没有历史的 '+num(a.unknown)+' 人次里，后来有 '+num(a.miss_unknown)+' 人次缺席。没记录也可能只是因为这份数据从 4 月底才开始。','Of '+num(a.unknown)+' patient-days with no visible history, '+num(a.miss_unknown)+' were missed. Records only start in late April, so we may simply be missing earlier visits.');
-let rand=t('预留的 '+a.reserve+' 个名额，近期模型在没有记录的人里找到 '+a.quota.recent.unknown_hits+' 个缺席人次。组内随机挑选平均会找到 '+a.random_mean.toFixed(1)+' 个。这个差距还需要更多日期验证。','Within the '+a.reserve+' reserved slots, the updated model found '+a.quota.recent.unknown_hits+' misses. Random selection in that group would average '+a.random_mean.toFixed(1)+'. More dates are needed to judge this difference.');
-put('result','<div class="verdict"><div><span>'+label+'　·　'+t('共 '+num(a.slots)+' 个电话名额',num(a.slots)+' total call slots')+'</span><h3>'+head+'</h3></div><p>'+t('符合条件的 '+num(a.total)+' 人次中，实际有 '+num(a.absent)+' 人次缺席。最好的名单找到了其中的 '+pct(best/a.absent)+'。','Of '+num(a.total)+' eligible patient-days, '+num(a.absent)+' were missed. The best list caught '+pct(best/a.absent)+' of those misses.')+'</p></div><div class="panel"><h3>'+t('假如按这份名单联系，里面有多少人后来没来？','How many people on each list later missed their visits?')+'</h3><div class="gridrow legend"><div>'+t('选人方法','Call order')+'</div><div>'+t('在入选名单中所占比例','Share of list later absent')+'</div><div class="right">'+t('后来缺席','Misses found')+'</div><div class="right">'+t('入选且无记录','Picked with no history')+'</div></div>'+rows+'<div class="aside">'+info+'<div>'+findings+'</div></div><div class="brief">'+issue+'</div>'+(quota?'<p class="fine">'+rand+'</p>':'')+'</div>');
+function results(){
+ const pack=db.capacity[k], a=day<0?pack.total:pack.daily[day], scores=a[quota?'quota':'free'];
+ const order=ids.slice().sort((x,y)=>scores[y].hits-scores[x].hits);
+ const first=order[0], best=scores[first].hits, leaders=order.filter(id=>scores[id].hits===best);
+ const tied=leaders.length>1, next=order[1], gap=best-scores[next].hits;
+ const scope=day<0?t('8 天 × 每天 '+k+' 个名额','8 days × '+k+' calls per day'):dt(a.date)+t(' · '+k+' 个名额',' · '+k+' calls');
+ const situation=quota?t('按比例预留','Proportional slots'):t('不预留名额','No reserved slots');
+ const winner=leaders.map(nameOf).join(t('、',' & '));
+ const title=tied?winner+t('并列第一',' tie'):nameOf(first);
+ const lead=tied?t('这次回放的结果','Replay result'):day<0?t('这次命中率最高，建议先试','Highest share · test this rule first'):t('当天命中率最高','Highest share on this date');
+ const rule=tied?(day<0&&k===50&&!quota?
+   t('两种排法打平。建议先试历史缺席率，工作人员能直接从出席记录里算出来。','I would test past absence rate first. Staff can calculate it from attendance records alone.'):
+   t('这些排法命中数相同，名单里的人可能不同。','The top lists identified the same number of misses. They may include different people.')):
+   rankBy()[ids.indexOf(first)];
+ const how=quota?t('每天先按有无历史记录分配名额，再分别排序，合计选 '+k+' 人。','Allocate slots by history group first, then rank within each group for '+k+' names per day.'):t('每天选前 '+k+' 人。','Take the top '+k+' each day.');
+ const why=tied?t('各自选出的 '+num(a.slots)+' 人次中，都有 '+best+' 人次后来缺席。','Each list included '+best+' later no-shows in '+num(a.slots)+' slots.'):
+   t('入选的 '+num(a.slots)+' 人次中，'+best+' 人次后来缺席（'+precision(best,a.slots)+'），比「'+nameOf(next)+'」多找出 '+gap+' 人次。',
+     best+' of '+num(a.slots)+' on the list missed their visit ('+precision(best,a.slots)+'). That’s '+gap+' more than the next list ('+nameOf(next).toLowerCase()+').');
+ put('question','<div class="eyebrow">'+t('01　门诊记录回放　/　巴西 · 2016','01　OUTPATIENT RECORDS　/　BRAZIL · 2016')+'</div>'+
+   '<h1 id="headline">'+t('每天只能多打 '+k+' 通提醒电话，先联系谁？','Who gets the '+k+' extra reminder calls each day?')+'</h1>'+
+   '<p class="intro">'+t('目标是优先提醒可能失约的人。四种排法各选同样多的人，只比','The goal is to reach people likely to miss a visit. Compare four equal-sized lists by ')+
+   '<b>'+t('名单命中率','one measure')+'</b>'+t('，即入选的人里后来没来的比例。越高越好。',', the share who later missed their visit. Higher is better.')+'</p>');
+ const rows=order.map(id=>{
+   const v=scores[id], top=v.hits===best;
+   return '<div data-method="'+id+'" class="barrow'+(top?' best':'')+'">'+
+     '<span class="method">'+nameOf(id)+'</span><span class="hit">'+v.hits+' <small>/ '+num(a.slots)+'</small></span>'+
+     '<strong class="rate">'+precision(v.hits,a.slots)+'</strong>'+
+     '<div class="track" aria-hidden="true"><i style="width:'+100*v.hits/a.slots+'%"></i></div></div>';
+ }).join('');
+ put('result','<div class="answer"><div class="answerhead">'+lead+'</div>'+
+   '<h2 id="winner" data-leaders="'+leaders.join(',')+'">'+title+'</h2>'+
+   '<p id="rule">'+(quota?how+' '+rule:rule+' '+how)+'</p><p id="edge">'+why+'</p>'+
+   '<a href="#example" id="explain">'+t('用 3 个人看懂排法 ↓','See how the rule ranks 3 people ↓')+'</a></div>'+
+   '<div class="board"><div class="scope">'+scope+'　·　'+situation+'</div>'+
+   '<div class="columns"><span>'+t('排序方法','Ranking rule')+'</span><span>'+t('缺席 / 入选','Missed / listed')+'</span><span>'+t('命中率','Share')+'</span></div>'+rows+
+   '<p class="limit">'+t('只核对历史出席记录。没有实际拨号，无法知道提醒能减少多少缺席。','This replay used past attendance. No calls were made, so the number of preventable misses is unknown.')+'</p></div>');
+ $('explain').onclick=$('goto').onclick=()=>pickExample(ids.indexOf(first));
+ put('recap',t('查看最高命中率 ↑　','See top result ↑　')+winner+' · '+precision(best,a.slots));
+ put('fairHelp',t('按两组当天人数占比，'+(quota?'已':'可')+'预留 '+a.reserve+' / '+num(a.slots)+' 个名额。',(quota?'Reserved by daily group size, ':'By daily group size, this would reserve ')+a.reserve+' of '+num(a.slots)+' slots.'));
+ const previously=a.free[first], reserved=a.quota[first];
+ const context=t('候选的 '+num(a.total)+' 人次里，'+num(a.unknown)+' 人次没有可见的历史记录（'+pct(a.unknown/a.total)+'）。','Of '+num(a.total)+' eligible patient-days, '+num(a.unknown)+' ('+pct(a.unknown/a.total)+') have no visible history. ');
+ const coverage=quota?t('按比例预留后，每张名单都选入其中 '+a.reserve+' 人次。','Every list now includes '+a.reserve+' of them. '):
+   t('「'+nameOf(first)+'」选入其中 '+previously.unknown+' 人次。','The '+nameOf(first).toLowerCase()+' list includes '+previously.unknown+' of them. ');
+ const contrast=t('按「'+nameOf(first)+'」排，预留名额后命中数从 '+previously.hits+' 变为 '+reserved.hits+'。','With '+nameOf(first).toLowerCase()+', reserving slots changes the count of later misses on the list from '+previously.hits+' to '+reserved.hits+'.');
+ put('reach','<b>'+t('谁可能被漏掉？','Who gets left out?')+'</b> '+context+coverage+contrast);
+ put('coverage','<p>'+t('名单命中率（Precision@'+k+'）= 入选后实际缺席的人次 ÷ 入选总人次。每种排法每天各取前 '+k+' 人，多天合计后再相除。','Precision@'+k+' is the number of later no-shows on a list divided by the number selected. Take the top '+k+' each day and pool the counts before dividing.')+'</p><p>'+t('可见历史短，有些人以前来过但记录不在数据里。每人每天最多入选一次，当天符合条件的预约全没来才算一次缺席。','The study period is short. Missing history can hide earlier visits. A person can be selected once per day. A miss means they missed every eligible visit on that day.')+'</p>'+
+  '<div class="counts">'+ids.map(id=>'<span>'+nameOf(id)+' <b class="unseen" data-rule="'+id+'">'+scores[id].unknown+'</b></span>').join('')+'</div>'+
+  '<p>'+t('上面列出各名单中没有可见历史的人次。如果按比例留出 '+a.reserve+' 个名额，更新模型在这组里命中 '+a.quota.recent.unknown_hits+' 人次，组内随机选取平均预期命中 '+a.random_mean.toFixed(1)+' 人次。','Counts above show selections without visible history. With '+a.reserve+' slots reserved, the updated model finds '+a.quota.recent.unknown_hits+' misses in that group. Random selection within the group would average '+a.random_mean.toFixed(1)+'.')+'</p>');
+ dayReadout();
+}
+function pickExample(i){
+ method=i;
+ mark('rank',i);
+ example();
 }
 let after=[58,20],access=[true,true,true,false];
 function dayReadout(){
  const rows=db.capacity[k].daily,which=quota?'quota':'free',delta=rows.map(d=>d[which].recent.hits-d[which].history.hits);
  const agg=delta.reduce((a,b)=>a+b,0),win=delta.filter(d=>d>0).length,loss=delta.filter(d=>d<0).length;
  const fmt=x=>(x>0?'+':'')+x;
- const pieces=[[t('近期版领先','Update ahead'),win],[t('历史规则领先','History ahead'),loss],[t('打平','Tied'),8-win-loss]];
- put('daynote','<div class="dayresult"><h3>'+t('加了近期记录，能每天都赢吗？','Does the update consistently beat history?')+'</h3>'+(day<0?'<div class="miniStats">'+pieces.map(([nm,n])=>'<div>'+nm+'<span class="em">'+n+t(' 天',' / 8 days')+'</span></div>').join('')+'</div>':'')+'<p>'+ (day<0?t('八天累计，近期版相对历史规则的命中差为 '+fmt(agg)+' 人次。单日差距从 '+fmt(Math.min(...delta))+' 到 '+fmt(Math.max(...delta))+'。','Over eight days, the difference was '+fmt(agg)+' missed visits (updated model minus history rule). Daily differences ranged from '+fmt(Math.min(...delta))+' to '+fmt(Math.max(...delta))+'.'):t('当天，近期版相对历史规则的命中差为 '+fmt(delta[day])+' 人次。换到全部日期可以查看稳定性。','On this date the difference was '+fmt(delta[day])+' misses. Select all dates to check consistency.'))+'</p><p class="fine">'+t('这些数字衡量名单里有多少人后来缺席。想知道多打电话能改变什么，请看下一步。','These counts measure who later missed a visit. The next example explores whether a reminder could have changed that outcome.')+'</p></div>');
+ const pieces=[[t('更新模型领先','Update ahead'),win],[t('历史规则领先','History ahead'),loss],[t('打平','Tied'),8-win-loss]];
+ put('daynote','<div class="dayresult"><h3>'+t('加了近期记录，能每天都赢吗？','Does the update consistently beat history?')+'</h3>'+(day<0?'<div class="miniStats">'+pieces.map(([nm,n])=>'<div>'+nm+'<span class="em">'+n+t(' 天',' / 8 days')+'</span></div>').join('')+'</div>':'')+'<p>'+ (day<0?t('八天累计，更新模型相对历史规则的命中差为 '+fmt(agg)+' 人次。单日差距从 '+fmt(Math.min(...delta))+' 到 '+fmt(Math.max(...delta))+'。','Over eight days, the difference was '+fmt(agg)+' missed visits (updated model minus history rule). Daily differences ranged from '+fmt(Math.min(...delta))+' to '+fmt(Math.max(...delta))+'.'):t('当天，更新模型相对历史规则的命中差为 '+fmt(delta[day])+' 人次。换到全部日期可以查看稳定性。','On this date the difference was '+fmt(delta[day])+' misses. Select all dates to check consistency.'))+'</p><p class="fine">'+t('这些数字衡量名单里有多少人后来缺席。第三部分演示电话可能改变什么。','These counts measure later no-shows on each list. Part 3 explores whether a reminder could have changed that outcome.')+'</p></div>');
  const data=day<0?db.capacity[k].total:rows[day];
  const h=data.free.history,r=data.quota.history,deltaH=r.hits-h.hits;
  const pitch=t('假如把名额按人数比例分，历史规则会怎样？','How would reserving slots change the history rule?');
@@ -126,8 +266,9 @@ function dayReadout(){
  $('daynote').insertAdjacentHTML('beforeend','<div class="decision"><b>'+pitch+'</b><br>'+alt+' '+t('这是覆盖范围和找出缺席之间的取舍。少找到一个缺席，不等于多损失一个预约。','This compares reach and detection. A missed prediction does not imply a lost appointment.')+'</div>');
 }
 function drawLesson(){
- const toc=t([['01　举例','最后一通给谁'],['02　历史实测','比较四张名单'],['03　假设实验','一通电话能改变什么'],['04　假设实验','有人取消，谁能补位']], [['01　EXAMPLE','Pick a name'],['02　OBSERVED','Test the lists'],['03　WHAT IF','Estimate call impact'],['04　WHAT IF','Fill open slots']]);
- put('journey',toc.map(([s,h],i)=>'<a href="#'+['example','test','calls','slots'][i]+'"><b>'+s+'</b>'+h+'</a>').join(''));
+ const toc=t([['01　看结果','哪张名单命中率高'],['02　看排法','三个人，最后一通给谁'],['03　假设实验','电话能改变谁的决定'],['04　候补安排','两个空位怎么分']],
+  [['01　Compare lists','Which rule leads?'],['02　Try the rules','Who gets the last call?'],['03　Test assumptions','Who benefits from a call?'],['04　Fill openings','Who can take each slot?']]);
+ put('journey',toc.map(([s,h],i)=>'<a href="#'+['test','example','calls','slots'][i]+'"><b>'+s+'</b>'+h+'</a>').join(''));
  const ctrls=['A','B'].map((g,i)=>'<div><h3>'+t(g+' 组　·　100 个预约','Group '+g+' · 100 bookings')+'</h3><p>'+t('常规提醒下的缺席率','Miss rate with usual reminders')+' <b>'+[60,35][i]+'%</b></p><label for="after'+i+'">'+t('加打电话后的缺席率','With extra calls')+' <output id="out'+i+'" for="after'+i+'"></output></label><input type="range" min="0" max="75" id="after'+i+'" value="'+after[i]+'"><span class="em" id="change'+i+'"></span></div>').join('');
  put('calls','<span class="hyp">'+t('03　情景假设 · 没有实际电话试验','03　Illustration · no calls were made')+'</span><h2>'+t('谁更可能因为电话而改变决定？','Whose plans could a call change?')+'</h2><p class="intro">'+t('两组各有 100 人。相同时间、相同成本，只够多联系其中一组。拖动滑块，假设电话后的缺席率，看看预计能少缺席多少次。','Two groups each have 100 bookings. Staff have enough time for one group at equal cost. Change the assumed miss rate after a call and compare missed visits avoided.')+'</p><div class="controls-flex"><button id="same">'+t('两组都少缺席 20%（相对降幅）','Same 20% relative reduction')+'</button><button id="initial">'+t('恢复原例','Reset example')+'</button></div><div class="pair">'+ctrls+'</div><div class="decision" aria-live="polite" id="diff"></div><p class="fine">'+t('计算方式为两组各自的常规缺席率减去加电话后的缺席率，再乘以 100 人。滑块数字由你设定。真实效果还要通过试验等方法估计。','For each group, subtract the assumed rate with a call from its usual rate, then multiply by 100 bookings. These inputs are fictional. Estimating real effects requires additional evidence, such as a randomized trial.')+'</p><p class="evidence">'+t('一项 2,247 人的随机试验中，在常规自动提醒上增加人工电话，缺席率由 29.2% 降至 22.8%。到诊率差异未达统计显著。这项研究没有比较本页四张名单。','In a randomized trial of 2,247 high-risk patients, the no-show rate was 29.2% with usual reminders and 22.8% with added phone outreach. The difference in arrivals was not significant. The trial did not compare these four lists.')+' <a href="https://link.springer.com/article/10.1007/s11606-016-3813-0">'+t('阅读原文','Read the trial')+'</a></p>');
  const refresh=()=>{after.forEach((a,i)=>{$('after'+i).value=a;$('out'+i).textContent=a+'%';let n=[60,35][i]-a;$('change'+i).textContent=t(n===0?'缺席次数不变':(n>0?'少缺席 ':'多缺席 ')+Math.abs(n)+' 次',n===0?'No change in misses':Math.abs(n)+(n>0?' fewer misses':' more misses'))});
@@ -155,25 +296,26 @@ function drawSchedule(){
 
 function render(){
 drawLesson();
- document.documentElement.lang=en?'en':'zh-Hans';document.title=t('门诊提醒名单','Who gets a reminder?')+' · V3 · Lu Zhang';
- put('symbol',phone);put('brand',t('门诊提醒 · V3','Outpatient reminders · V3'));put('goto',t('直接看真实数据 ↓','Skip to real data ↓'));put('lang',t('English','中文'));
- put('example','<div class="eyebrow">'+t('虚构例子　/　3 位预约者，1 通电话','FICTIONAL EXAMPLE　/　3 PATIENTS, 1 CALL')+'</div><h1>'+t('只有一通电话，按什么顺序选人？','Who gets the last reminder call?')+'</h1><p class="intro">'+t('你在门诊值班。三个人明天都有预约，但你只来得及额外打一个电话。三种规则各排一张名单。先看谁可能缺席，再看电话能不能改变结果。','You work at a clinic. Three patients have appointments tomorrow, but there’s time for just one extra reminder. Each rule produces a separate list. First compare who might miss a visit. Then explore whose plans might change with a call.')+'</p>');
- put('choose',t('按什么顺序选人？','Choose who goes first'));options('rank',[0,1,2],method,t(['等得最久','过去缺席多','模型评分高'],['Longest wait','History rule','Model score']));
- put('scores',t('分数是怎么算的？','How do the scores work?'));
- put('logic','<p>'+t('历史分数 =（过去缺席天数 + 1）÷（有预约的天数 + 4）。小陈得 3 ÷ 7，约 42.9%。小周没有记录，从 1 ÷ 4 开始。这样第一次缺席的人不会一下子被打成 100%。','History score = (missed days + 1) ÷ (booked days + 4). Sam gets 3 ÷ 7, or 42.9%. Jo starts at 1 ÷ 4. This keeps a single missed appointment from yielding 100%.')+'</p><p>'+t('三人的预约都是周四。前两人过去的预约分别在 18、12、6 天前。模型在历史数据上训练，分数用于排序，个人实际缺席概率仍有不确定性。','These fictional visits fall on Thursday. Alex and Sam each had appointments 18, 12 and 6 days earlier. The fitted model produces ranking scores. Individual risks remain uncertain.')+'</p>');example();
- put('question','<div class="eyebrow">'+t('02　历史回放　/　巴西门诊，2016 年','02　REAL DATA REPLAY　/　BRAZIL, 2016')+'</div><h2>'+t('名额一样，哪份名单里的缺席更多？','Which lists caught more missed visits?')+'</h2><p class="intro">'+t('先藏起出勤结果，每种方法每天选同样多的人，再查名单里有多少人后来真的没来。同一人同一天只算一次。没有实际拨打电话。','Hide attendance, build equal-sized lists each day, then count who actually missed every eligible visit. Count each person once per day. No calls were made.')+'</p>');
- put('budget',t('每天能打几通？','Extra calls per day'));options('cap',[50,100,200],k,[50,100,200]);put('dates',t('看哪几天？','Review dates'));put('day',[t('全部 8 天','All 8 days'),...db.capacity[100].daily.map(x=>dt(x.date))].map((s,i)=>'<option value="'+(i-1)+'">'+s+'</option>').join(''));$('day').value=day;
- put('fairLabel',t('给没有历史记录的人留名额','Reserve slots for people with no history'));$('protect').checked=quota;results();
+ document.documentElement.lang=en?'en':'zh-Hans';document.title=t('门诊提醒名单','Who gets a reminder?')+' · V3.1 · Lu Zhang';
+ put('symbol',phone);put('brand',t('门诊提醒 · V3.1','Outpatient reminders · V3.1'));put('goto',t('看 3 人示例 ↓','How ranking works ↓'));put('lang',t('English','中文'));
+ put('exampleTitle','<div class="eyebrow">'+t('02　虚构示例　/　3 位预约者，1 通电话','02　FICTIONAL EXAMPLE　/　3 PATIENTS, 1 CALL')+'</div>'+
+  '<h2>'+t('只剩一通电话，谁排第一？','Who gets the last call?')+'</h2>'+
+  '<p class="intro">'+t('这里单独演示排序，不预留名额。切换排法，看第一名怎么变。模型分数决定个人排在哪儿，事后的出席记录才能给整张名单打分。','Try each rule with one unreserved slot. A model score ranks a person. Only later attendance records can tell us how well the whole list did.')+'</p>');
+ put('choose',t('换一种排法','Try a ranking rule'));options('rank',[0,1,2,3],method,names());
+ put('scores',t('为什么小陈缺了 2 次，历史分数却是 42.86%？','Why does missing 2 of 3 visits give Sam a score of 42.86%?'));
+ put('logic','<p>'+t('历史分数 =（过去缺席天数 + 1）÷（有预约的天数 + 4）。小陈得 3 ÷ 7，约 42.86%。小周没有记录，从 1 ÷ 4 开始。这样第一次缺席的人不会一下子被打成 100%。','History score = (missed days + 1) ÷ (booked days + 4). Sam gets 3 ÷ 7, or 42.86%. Jo starts at 1 ÷ 4. This keeps a single missed appointment from yielding 100%.')+'</p><p>'+t('三人的预约都是周四。前两人过去的预约分别在 18、12、6 天前。模型在历史数据上训练，分数用于排序，个人实际缺席概率仍有不确定性。','These fictional visits fall on Thursday. Alex and Sam each had appointments 18, 12 and 6 days earlier. The fitted model produces ranking scores. Individual risks remain uncertain.')+'</p>');example();
+ put('budget',t('每天能多打几通？','Extra calls per day'));options('cap',[50,100,200],k,[50,100,200]);put('dates',t('查看日期','Review dates'));put('day',[t('全部 8 天','All 8 days'),...db.capacity[100].daily.map(x=>dt(x.date))].map((s,i)=>'<option value="'+(i-1)+'">'+s+'</option>').join(''));$('day').value=day;
+ put('fairLabel',t('给没有可见历史的人预留名额','Reserve slots for people with no recorded history'));put('auditTitle',t('查看各名单覆盖了谁、每天的表现是否稳定','Check coverage and day-to-day results'));$('protect').checked=quota;results();
  const detail=(title,s)=>'<details><summary>'+title+'</summary><p>'+s+'</p></details>';
  put('more','<div class="impact"><b>'+t('打电话会让人改主意吗？','Would a call change the outcome?')+'</b> '+t('有人忘了时间，提醒可能有用。有人交通不便，提醒也来不了。只有进一步比较常规提醒和额外电话，才能判断多打电话有没有用。','A call may help someone who forgot. It may do little for someone without transportation. A randomized comparison against usual reminders would be needed to measure any benefit.')+'</div>'+
  detail(t('为什么 100 通和 200 通的赢家不同？','Why does the lead change at 200 calls?'),t('八天都不留名额时，历史规则在每天前 100 人里找到 329 个后来缺席的人次，原模型找到 317。每天第 101 至 200 人里，原模型比历史规则多找出 40 个，抵消落后的 12 个，最后反超 28 个。','Across eight days without reserved slots, history found 329 misses in the daily top 100 versus 317 for the original model. In ranks 101–200 the original model found 40 more than history, overcoming the 12-count deficit and finishing 28 ahead.'))+
- detail(t('新模型改了什么？','What changed in the new model?'),t('表中保留了原实验的 317 次命中，固定训练顺序并关闭提前停止后，基准是 318 次。原模型看了等待天数、星期、当天预约数和历史记录。新模型还看上次来没来、距今多久和最近两周的表现。每天 100 个名额时，固定训练顺序的原模型命中 318，增加这些特征后命中 324。若历史记录晚到 4 天，只能命中 310。','The chart keeps the original run (317 hits at 100 per day). Fixing row order and disabling early stopping gave 318. The original model used wait, weekday, visit count and attendance history. The update adds recent gaps, the latest outcome and a two-week summary. With 100 calls per day, the stabilized baseline found 318 misses. Recent features brought that to 324. Delaying historical data by four days reduced it to 310.'))+
+ detail(t('更新模型改了什么？','What changed in the new model?'),t('表中保留了原实验的 317 次命中，固定训练顺序并关闭提前停止后，基准是 318 次。原模型用梯度提升树综合考虑等待天数、星期、当天预约数和历史记录。更新模型还看上次来没来、距今多久和最近两周的表现。每天 100 个名额时，固定训练顺序的原模型命中 318，增加这些特征后命中 324。若历史记录晚到 4 天，只能命中 310。','The chart keeps the original run (317 hits at 100 per day). Fixing row order and disabling early stopping gave 318. The original gradient-boosted trees used wait, weekday, visit count and attendance history. The update adds recent gaps, the latest outcome and a two-week summary. With 100 calls per day, the stabilized baseline found 318 misses. Recent features brought that to 324. Delaying historical data by four days reduced it to 310.'))+
  detail(t('训练时能看到未来吗？','What was known at prediction time?'),t('原始 110,527 条预约中，至少提前两天约好的才进入候选。历史只看到预约日的三天前。4 月 29 日至 5 月 17 日训练，5 月 20 至 25 日验证，再用截至 5 月 25 日的记录重训。5 月 30 日至 6 月 8 日有八个测试日。后续改动复用了这些日期，还需用新数据验证。','Of 110,527 source records, only visits booked at least two days ahead qualified. Prior outcomes were visible through three days before each visit. Train Apr 29–May 17, validate May 20–25, refit through May 25 and replay eight dates from May 30 to June 8. The updated method reuses these test dates and needs fresh validation.'))+
- detail(t('能推荐给医院直接使用吗？','Ready for a hospital to use?'),t('还不行。原模型和新模型的 AUC 都约为 0.561，区分能力有限。先用新一批本地记录验证分组表现和数据延迟，再经过审批，小范围随机比较额外提醒与常规提醒。','No. Both models have limited discrimination with AUC around 0.561. First validate on new local data and check group coverage and delays. An approved pilot could then randomize extra calls against routine reminders.')));
- put('links','<span class="sources">Lu Zhang　·　'+t('公开数据练习。名额是假设，未使用 Mayo 患者资料。','Public data and hypothetical capacity. No Mayo patient data.')+'</span><br><a href="https://github.com/rockyzl/outpatient-reminder-study/tree/v3.0.0">'+t('V3 代码和实测结果','V3 code and results')+'</a><a href="https://www.kaggle.com/datasets/joniarroba/noshowappointments">'+t('数据来源','Source data')+'</a><a href="https://pubmed.ncbi.nlm.nih.gov/27503436/">'+t('提醒电话随机试验','Reminder trial')+'</a>');
+ detail(t('能推荐给医院直接使用吗？','Ready for a hospital to use?'),t('还不行。原模型和更新模型的 AUC 都约为 0.561，区分能力有限。先用新一批本地记录验证分组表现和数据延迟，再经过审批，小范围随机比较额外提醒与常规提醒。','No. Both models have limited discrimination with AUC around 0.561. First validate on new local data and check group coverage and delays. An approved pilot could then randomize extra calls against routine reminders.')));
+ put('links','<span class="sources">Lu Zhang　·　'+t('公开数据练习。名额是假设，未使用 Mayo 患者资料。','Public data and hypothetical capacity. No Mayo patient data.')+'</span><br><a href="https://github.com/rockyzl/outpatient-reminder-study/tree/v3.1.0">'+t('V3.1 代码和实测结果','V3.1 code and results')+'</a><a href="https://www.kaggle.com/datasets/joniarroba/noshowappointments">'+t('数据来源','Source data')+'</a><a href="https://pubmed.ncbi.nlm.nih.gov/27503436/">'+t('提醒电话随机试验','Reminder trial')+'</a>');
 }
 function mark(id,v){for(const el of $(id).children)el.setAttribute('aria-pressed',Number(el.dataset.v)===v)}
-$('rank').onclick=e=>{if(e.target.dataset.v!==undefined){method=+e.target.dataset.v;mark('rank',method);example()}};
+$('rank').onclick=e=>{if(e.target.dataset.v!==undefined){pickExample(+e.target.dataset.v)}};
 $('cap').onclick=e=>{if(e.target.dataset.v){k=+e.target.dataset.v;mark('cap',k);results()}};
-$('day').onchange=()=>{day=+$('day').value;results()};$('protect').onchange=()=>{quota=$('protect').checked;results()};$('lang').onclick=()=>{en=!en;render()};render();
+$('day').onchange=()=>{day=+$('day').value;results()};$('protect').onchange=()=>{quota=$('protect').checked;results()};$('lang').onclick=()=>{en=!en;history.replaceState(null,'',en?'#en':'#zh');render()};render();
 </script></body></html>

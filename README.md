@@ -1,21 +1,23 @@
-# Who gets the last reminder call?
+# Who gets the 100 extra reminder calls each day?
 
-[Open the V3 demo](https://rockyzl.github.io/outpatient-reminder-study/v3/) · [中文演示](https://rockyzl.github.io/outpatient-reminder-study/v3/#zh) · [Methods and controls](ORIGINAL.md)
+[Open the V3.1 demo](https://rockyzl.github.io/outpatient-reminder-study/v3/) · [中文演示](https://rockyzl.github.io/outpatient-reminder-study/v3/#zh) · [Methods and controls](ORIGINAL.md)
 
-A clinic has fewer reminder calls than appointments. Walk through three fictional bookings, then replay 20,509 eligible patient-days across eight dates in a [public Brazilian dataset](https://www.kaggle.com/datasets/joniarroba/noshowappointments). Choose a daily budget and see which missed visits each list would have identified. No one was contacted.
+**At 100 extra calls per day, I would test the past absence rate first.** On eight clinic dates it identified 329 later no-shows in 800 slots (41.1%). The updated model found 324, the original model 317 and the longest-wait list 219. The lead over the updated model was just five. All three attendance-based methods left out everyone without recorded history at this capacity.
 
-## Four steps from a score to a decision
+The V3.1 demo compares four ways to order the same bookings. The single measure is **precision at the daily limit**. Divide the number of selected patient-days with a later no-show by the number selected, pooling the dates. This grades each list against observed attendance. No one was contacted and these counts cannot measure the benefit of a call.
 
-1. **Choose whom to call.** With one call left, compare three fictional bookings. Each rule ranks the same people differently.
-2. **Check the lists against observed outcomes.** Set a daily limit of 50, 100 or 200. Compare four lists, inspect one date at a time and reserve slots for people with no visible history. With 100 slots a day and no reservation, the recent-history model beat the history rule on two dates, tied on two and trailed on four. Reserving slots under the history rule brought 341 previously unrepresented patient-days onto the list and reduced observed misses on it from 329 to 296.
+## Four steps from a list to a decision
+
+1. **Compare lists.** Replay 20,509 eligible patient-days from a [public Brazilian dataset](https://www.kaggle.com/datasets/joniarroba/noshowappointments). Switch between 50, 100 and 200 calls per day, inspect one date or reserve slots by group size. The leading rule, counts and percentages update together. At 100 per day the updated model beat the history rule on two dates, tied on two and trailed on four. Reserving slots under the history rule reached 341 previously unrepresented patient-days and changed the count of later misses from 329 to 296.
+2. **See how each rule ranks three fictional patients.** The longest wait puts Alex first. The adjusted past absence rate and both model scores put Sam first. Each rule creates its own list.
 3. **Explore what a call could change.** In a hypothetical example, 100 calls could avert two misses in the higher-risk group or 15 in the lower-risk group. Change the assumed effects to see when that choice reverses. The dataset cannot estimate those effects.
 4. **Fill two confirmed openings.** In a fictional waitlist, one person can attend only in the morning and another can attend either time. Compare sequential offers with evaluating all feasible assignments. Both people have equal priority and each can take one opening. The example assumes compatible offers are accepted.
 
-V3 uses the same aggregate replay as [the earlier study](https://github.com/rockyzl/outpatient-reminder-study/tree/0cbdcffcd72f38b9bf0be4504b0dd971cf35ab4e). It adds the daily comparison and two simulations. No additional appointments or outreach outcomes were collected. The simulations illustrate decisions and do not reproduce a clinic's scheduling system.
+V3.1 changes the presentation and uses the same aggregate replay as [the earlier study](https://github.com/rockyzl/outpatient-reminder-study/tree/0cbdcffcd72f38b9bf0be4504b0dd971cf35ab4e). No additional appointments or outreach outcomes were collected. The simulations illustrate decisions and do not reproduce a clinic's scheduling system.
 
-## What would I try first?
+## How does the decision change?
 
-At 100 calls a day, start local testing with a simple history rule. It found five more misses than the updated model, but both left everyone with no visible history out of the list. Reconsider if staff can make 200 calls or if access for those without prior records matters. These comparisons are too short to support deployment.
+At 50 calls per day the past absence rate ties the updated model. At 200 the original model leads. Requiring proportional access changes the result at 100 per day. Eight historical dates are insufficient for deployment.
 
 | Daily slots | Wait | History rule | Original boosted trees | Trees with recent visits |
 |---|---:|---:|---:|---:|
